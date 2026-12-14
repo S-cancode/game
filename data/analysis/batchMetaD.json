@@ -1,0 +1,667 @@
+{
+  "source": "metadata",
+  "videos": [
+    {
+      "id": "CB5bG4mvnS0",
+      "title": "Codex's Browser Agent Automates Literally Anything",
+      "concepts": [
+        {
+          "name": "Browser agents",
+          "category": "agents",
+          "kid_explanation": "A browser agent is an AI that can open websites, click buttons and type, just like you do on a computer, to finish a job for you.",
+          "analogy": "Like a helper sitting at your computer who follows your instructions and moves the mouse for you.",
+          "demo_idea": "One kid is the 'agent' with eyes open, another gives only goal-level instructions ('find the red book on the shelf') and the agent works out the steps."
+        },
+        {
+          "name": "AI testing your app (QA)",
+          "category": "building-apps",
+          "kid_explanation": "An AI can click through an app you built to look for things that break, so you find bugs before real people do.",
+          "analogy": "Like a friend who test-rides your homemade go-kart to check the wheels don't fall off.",
+          "demo_idea": "Build a paper 'app' with flaps to open; have a partner try every flap in order and note any that are stuck or missing."
+        },
+        {
+          "name": "API vs macro vs browser agent",
+          "category": "tools-skills",
+          "kid_explanation": "An API is a direct pipe between programs, a macro repeats the exact same clicks, and a browser agent can think and adapt; you pick the simplest one that works.",
+          "analogy": "Getting a snack: a vending machine slot (API), a robot arm that always grabs from the same spot (macro), or a person who looks around the kitchen (agent).",
+          "demo_idea": "Hide a sweet in three ways and time how long each 'method' takes to get it: fixed route, exact repeated moves, or a searcher who can look around."
+        },
+        {
+          "name": "Browser use vs computer use",
+          "category": "agents",
+          "kid_explanation": "Browser use means the AI only works inside web pages, while computer use lets it control the whole computer, including other programs.",
+          "analogy": "A guest allowed only in the living room versus one allowed to walk through the whole house.",
+          "demo_idea": "Draw a house map; mark which rooms a 'browser' robot and a 'computer' robot can visit, then decide which one can complete given chores."
+        },
+        {
+          "name": "Keeping logins safe",
+          "category": "safety-ethics",
+          "kid_explanation": "Agents can use websites you are already logged into, so you must think carefully about which accounts you let them touch.",
+          "analogy": "Lending someone your house key means they can open every door, so you only lend it to people you trust for a clear job.",
+          "demo_idea": "Sort pretend 'keys' (school portal, game account, bank) into piles: OK for a helper robot, ask a grown-up, never share."
+        }
+      ],
+      "key_takeaways": [
+        "AI agents can now use websites and apps for you, even ones with no API.",
+        "Choose the simplest tool that works: API first, then macros, then a browser agent.",
+        "Letting an agent use logged-in accounts needs care and trust."
+      ]
+    },
+    {
+      "id": "XNQBCRcwXV4",
+      "title": "I Deleted All My Claude Skills... And Claude Got Smarter",
+      "concepts": [
+        {
+          "name": "Too many instructions can hurt",
+          "category": "prompting",
+          "kid_explanation": "Old rules written for a weaker AI can get in the way of a smarter one, so sometimes deleting instructions makes it work better.",
+          "analogy": "Training wheels help when you learn to ride, but once you can balance they just slow you down.",
+          "demo_idea": "Give a friend a drawing task with 15 tiny rules, then the same task with one clear goal, and compare which result is better and faster."
+        },
+        {
+          "name": "Prompt the goal, not every step",
+          "category": "prompting",
+          "kid_explanation": "Tell the AI what you want to end up with and why, and let it figure out the steps instead of micromanaging.",
+          "analogy": "Telling a taxi driver the address instead of shouting every left and right turn.",
+          "demo_idea": "Guide a blindfolded partner to a target once with step-by-step orders and once by just describing the goal spot; discuss which felt smoother."
+        },
+        {
+          "name": "Let the AI check its own work",
+          "category": "agents",
+          "kid_explanation": "Giving the AI a way to test whether it succeeded, like a checklist or a test, helps it fix its own mistakes.",
+          "analogy": "An answer key at the back of a maths book lets you check your homework yourself.",
+          "demo_idea": "Build a Lego shape from memory, then compare it with a photo 'answer key' and fix any differences."
+        },
+        {
+          "name": "Test advice before copying it",
+          "category": "ai-basics",
+          "kid_explanation": "Just because an expert says something works doesn't mean it works for you, so run your own fair test with and without the change.",
+          "analogy": "A science fair experiment: try the plant with fertiliser and without to see what really happens.",
+          "demo_idea": "Test a 'tip' (e.g. folding paper planes a certain way) by flying 5 planes each way and recording distances."
+        }
+      ],
+      "key_takeaways": [
+        "Newer, smarter models may need fewer instructions, not more.",
+        "Keep useful context but stop micromanaging how the AI works.",
+        "Give the AI a clear goal and a way to verify its own work."
+      ]
+    },
+    {
+      "id": "PQBYZQqan2g",
+      "title": "Grok Bot is For Real. What You Need to Know.",
+      "concepts": [
+        {
+          "name": "A team of specialist agents",
+          "category": "agents",
+          "kid_explanation": "Instead of one AI doing everything, you can have several AIs that each have their own job, like a sports team.",
+          "analogy": "A restaurant kitchen with a chef, a baker and a dishwasher, each good at one thing.",
+          "demo_idea": "Split a poster-making task among three 'agents' (writer, artist, checker) and compare it to one person doing it all."
+        },
+        {
+          "name": "Agents messaging each other",
+          "category": "agents",
+          "kid_explanation": "Agents can pass notes to one another so one can hand work to the next, like building a website together.",
+          "analogy": "A relay race where each runner passes the baton to the next.",
+          "demo_idea": "Play a relay where each kid adds one part of a drawing and passes a note telling the next person what to add."
+        },
+        {
+          "name": "Triggers and scheduled routines",
+          "category": "automation",
+          "kid_explanation": "A trigger starts an agent automatically, like at 7am every morning or when a new message arrives.",
+          "analogy": "An alarm clock that goes off at the same time every day, or a doorbell that rings when someone presses it.",
+          "demo_idea": "Set up 'if-this-then-that' cards (when the timer rings, water the plant) and act them out."
+        },
+        {
+          "name": "Skills that improve over time",
+          "category": "tools-skills",
+          "kid_explanation": "A skill is a saved how-to for the agent, and it can be updated when the agent learns a better way.",
+          "analogy": "A family recipe card you scribble improvements on each time you bake.",
+          "demo_idea": "Write a recipe card for making a paper boat, try it, and edit the card after each attempt to fix confusing steps."
+        },
+        {
+          "name": "Connectors to your apps",
+          "category": "tools-skills",
+          "kid_explanation": "Connectors plug the AI into apps like calendars or chat so it can read and do things there.",
+          "analogy": "Plugging a game controller into a console so it can control the game.",
+          "demo_idea": "Draw an AI 'brain' in the middle and connect strings to cards for calendar, email and weather; decide what each string lets the AI do."
+        },
+        {
+          "name": "Don't believe the hype",
+          "category": "safety-ethics",
+          "kid_explanation": "New AI tools have limits, so test what they can really do before relying on them for everything.",
+          "analogy": "A toy advert looks amazing on TV, but you check reviews before spending your pocket money.",
+          "demo_idea": "Compare a toy's box claims with what it actually does when you play with it, and list the differences."
+        }
+      ],
+      "key_takeaways": [
+        "You can run several specialised agents that share skills and talk to each other.",
+        "Triggers and schedules let agents work without you pressing go.",
+        "Every tool has limits, so avoid hype and test it first."
+      ]
+    },
+    {
+      "id": "LVAHYV4Xrto",
+      "title": "How to Build a One Person AI Business (Using Claude Code)",
+      "concepts": [
+        {
+          "name": "Solving real problems for customers",
+          "category": "business-money",
+          "kid_explanation": "A business works when it fixes a problem that people actually have, not just when it shows off cool tech.",
+          "analogy": "A lemonade stand next to a hot football pitch sells more than one in the rain.",
+          "demo_idea": "Ask family members what annoying chore they'd love help with, then design a simple 'service' to fix one."
+        },
+        {
+          "name": "Service ladder",
+          "category": "business-money",
+          "kid_explanation": "You start by offering a small, simple service and climb up to bigger ones as people trust you more.",
+          "analogy": "Climbing a ladder rung by rung instead of jumping to the top.",
+          "demo_idea": "Draw a ladder and fill rungs from 'help once' to 'help every week' for a pretend pet-sitting service."
+        },
+        {
+          "name": "Build for yourself first",
+          "category": "building-apps",
+          "kid_explanation": "Try making AI tools for your own tasks first, so you learn how they work before building for others.",
+          "analogy": "Practising a magic trick on yourself in the mirror before performing it for friends.",
+          "demo_idea": "Make a tiny AI helper plan for your own homework routine and test it for a week."
+        },
+        {
+          "name": "Find the bottleneck",
+          "category": "business-money",
+          "kid_explanation": "Look for the one slowest step that holds everything up, because fixing that helps the most.",
+          "analogy": "The narrow neck of a bottle controls how fast water pours, no matter how big the bottle is.",
+          "demo_idea": "Run a sandwich assembly line with one deliberately slow step and see how it limits the whole line."
+        },
+        {
+          "name": "Pricing your work",
+          "category": "business-money",
+          "kid_explanation": "Deciding what to charge depends on how much your help is worth to the customer, not just how long it takes.",
+          "analogy": "A plaster is cheap, but a plaster when you've cut yourself far from home feels very valuable.",
+          "demo_idea": "Role-play pricing a 'car wash' for a normal day versus the day before a wedding and discuss why value changes."
+        }
+      ],
+      "key_takeaways": [
+        "Most AI projects fail because they never solve a real paying problem.",
+        "Start small, build for yourself, then climb a service ladder.",
+        "Find the customer's biggest constraint and price on value."
+      ]
+    },
+    {
+      "id": "IVx8OSMbTss",
+      "title": "Build & Sell AI SaaS Products (2 HOUR COURSE)",
+      "concepts": [
+        {
+          "name": "Research agents find a real need",
+          "category": "agents",
+          "kid_explanation": "AI agents can read thousands of online comments to spot what problems people keep complaining about.",
+          "analogy": "Listening at the lunch table to hear what everyone wishes existed.",
+          "demo_idea": "Collect 20 sticky-note wishes from classmates and group the similar ones to find the most common need."
+        },
+        {
+          "name": "Planning and delegating a build",
+          "category": "building-apps",
+          "kid_explanation": "Before building, you write a plan, then hand different parts to different AI agents to build.",
+          "analogy": "An architect draws the blueprint, then builders, plumbers and electricians each do their part.",
+          "demo_idea": "Plan a Lego town on paper, then assign roads, houses and park to different builders."
+        },
+        {
+          "name": "Deploying to the internet",
+          "category": "building-apps",
+          "kid_explanation": "Deploying means putting your app online with services like GitHub and Vercel so anyone can visit it at a web address.",
+          "analogy": "Moving your painting from your bedroom to a gallery with a street address so the public can see it.",
+          "demo_idea": "Make a paper 'website', give it a pretend address, and 'publish' it on a class noticeboard."
+        },
+        {
+          "name": "Using AI to break your app",
+          "category": "safety-ethics",
+          "kid_explanation": "A second AI can try hard to break your app and run a security review so problems get fixed before launch.",
+          "analogy": "Asking a friend to try to knock down your sandcastle to find the weak walls.",
+          "demo_idea": "Build a card tower and let a partner gently test it; reinforce the spots that fall."
+        },
+        {
+          "name": "Logins and payments",
+          "category": "building-apps",
+          "kid_explanation": "Real apps need a safe way for people to sign in and pay, which tools like Supabase and Stripe handle.",
+          "analogy": "A club with a door check for members and a ticket booth for entry fees.",
+          "demo_idea": "Set up a pretend club with membership cards and a token 'payment' at the door."
+        },
+        {
+          "name": "Getting first customers and pricing",
+          "category": "business-money",
+          "kid_explanation": "After building, you still need to find your first users and test prices instead of guessing.",
+          "analogy": "Opening a new shop and handing out samples to see who comes back.",
+          "demo_idea": "Offer a homemade bookmark at three different pretend prices and count which gets the most 'buyers'."
+        }
+      ],
+      "key_takeaways": [
+        "Start with a real pain point found through research, not a guess.",
+        "AI agents can plan, build, deploy and even security-test an app in a day.",
+        "Building is only half the job; finding customers and pricing matter too."
+      ]
+    },
+    {
+      "id": "7WZ6XldxX0U",
+      "title": "5000 Hours of Building AI in Just 17 Minutes",
+      "concepts": [
+        {
+          "name": "Tools matter less than skills",
+          "category": "ai-basics",
+          "kid_explanation": "AI tools change all the time, so learning how to think and solve problems matters more than any one app.",
+          "analogy": "A great cook can make a good meal in any kitchen, not just with one special pan.",
+          "demo_idea": "Draw the same picture with a pencil, a crayon and a marker and notice your skill carries over."
+        },
+        {
+          "name": "Keep proof of your results",
+          "category": "business-money",
+          "kid_explanation": "Save evidence of what your AI projects achieved, because proof convinces people more than talk.",
+          "analogy": "A trophy shelf or sticker chart shows what you've really done.",
+          "demo_idea": "Make a 'receipts' folder for a week, adding photos or notes of every mini project you finish."
+        },
+        {
+          "name": "Does it actually work?",
+          "category": "agents",
+          "kid_explanation": "An AI project isn't done until you've checked it really works, not just that it looks finished.",
+          "analogy": "A cake that looks great but is raw inside isn't finished; you poke it with a skewer to check.",
+          "demo_idea": "Build a paper bridge and test it with coins before declaring it 'done'."
+        },
+        {
+          "name": "Measure one number",
+          "category": "business-money",
+          "kid_explanation": "Pick one clear number to track, like time saved, so you know if your AI project is helping.",
+          "analogy": "A football team focuses on goals scored, not how shiny their boots are.",
+          "demo_idea": "Time how long a chore takes before and after using a 'helper trick' and graph the one number."
+        },
+        {
+          "name": "Clogs and leaks in a process",
+          "category": "automation",
+          "kid_explanation": "Before automating, figure out if work is getting stuck (a clog) or lost (a leak) so you fix the right thing.",
+          "analogy": "A garden hose can fail because it's kinked or because it has a hole.",
+          "demo_idea": "Pour water through a funnel-and-tube setup with a pinch and a hole; find and fix each problem."
+        }
+      ],
+      "key_takeaways": [
+        "Skills and thinking last longer than any specific AI tool.",
+        "Check that things truly work and measure one clear result.",
+        "Show proof of results instead of just talking about them."
+      ]
+    },
+    {
+      "id": "Lg5TYWPSg6M",
+      "title": "18 Months of Pricing AI Automations in 21 Mins",
+      "concepts": [
+        {
+          "name": "Cost, value and price",
+          "category": "business-money",
+          "kid_explanation": "Cost is what it takes you to make something, value is how much it helps the customer, and price sits between them.",
+          "analogy": "A homemade card costs pennies in paper but can mean a lot to Grandma.",
+          "demo_idea": "List a lemonade stand's costs, guess what it's worth to a thirsty runner, then pick a fair price in between."
+        },
+        {
+          "name": "Why hourly pay can backfire",
+          "category": "business-money",
+          "kid_explanation": "If you get paid per hour, working faster with AI means earning less, so charging for results can be fairer.",
+          "analogy": "A super-fast snow shoveller paid per hour gets less than a slow one for the same clean driveway.",
+          "demo_idea": "Compare earnings for a fast and slow worker paid hourly versus per finished job."
+        },
+        {
+          "name": "Asking good questions first",
+          "category": "business-money",
+          "kid_explanation": "A discovery call is a chat where you ask the customer lots of questions to understand their problem before building anything.",
+          "analogy": "A doctor asks what hurts before giving medicine.",
+          "demo_idea": "Play 20 questions to discover what a 'customer' wants help with before offering a solution."
+        },
+        {
+          "name": "Paying in milestones",
+          "category": "business-money",
+          "kid_explanation": "Big projects are split into chunks, and you get paid as each chunk is finished.",
+          "analogy": "Collecting a sticker for each level of a video game rather than only at the very end.",
+          "demo_idea": "Break a model-building project into 3 checkpoints and award a token at each one."
+        },
+        {
+          "name": "Running costs of AI",
+          "category": "ai-models",
+          "kid_explanation": "Using AI through an API costs a little money each time, so someone has to agree who pays for it.",
+          "analogy": "Like electricity for a toy that plugs in: someone pays the power bill.",
+          "demo_idea": "Give each 'AI request' a token cost and see how many tokens a pretend automation uses in a day."
+        }
+      ],
+      "key_takeaways": [
+        "Price AI work on the value it creates, not the hours it takes.",
+        "Learn the customer's numbers through good questions first.",
+        "Agree on milestones and who pays ongoing API costs."
+      ]
+    },
+    {
+      "id": "Ums8suyAG1A",
+      "title": "This AI Technology Will Replace Millions (Here's How to Prepare)",
+      "concepts": [
+        {
+          "name": "Agentic AI",
+          "category": "agents",
+          "kid_explanation": "Agentic AI doesn't just answer questions, it can take actions and finish multi-step tasks by itself.",
+          "analogy": "The difference between a map that shows the way and a driver who takes you there.",
+          "demo_idea": "Compare giving someone directions on paper versus them physically leading you to the spot."
+        },
+        {
+          "name": "AI is software, not a robot",
+          "category": "ai-basics",
+          "kid_explanation": "Most AI changing jobs lives inside computers as programs, not as walking metal robots.",
+          "analogy": "Like a calculator app on a phone rather than a robot doing sums with its hands.",
+          "demo_idea": "Sort pictures into 'robot with a body' and 'AI inside a computer' and discuss which is more common."
+        },
+        {
+          "name": "How AI changes jobs",
+          "category": "safety-ethics",
+          "kid_explanation": "AI can do some tasks people used to do, so it's smart to learn how to work alongside it.",
+          "analogy": "When tractors arrived, farmers who learned to drive them could do much more.",
+          "demo_idea": "Pick a job (like a librarian) and list which tasks AI could help with and which need a human."
+        },
+        {
+          "name": "Learning to direct AI",
+          "category": "agents",
+          "kid_explanation": "The key skill is learning to give AI agents good jobs to do and check their work.",
+          "analogy": "Being the coach who plans the plays rather than a player who only follows them.",
+          "demo_idea": "Coach a friend through a simple task using only clear instructions and a final check."
+        }
+      ],
+      "key_takeaways": [
+        "Agentic AI can carry out real tasks inside companies.",
+        "It is software, not robots, and it is already changing jobs.",
+        "Learning to build and direct agents is a valuable skill."
+      ]
+    },
+    {
+      "id": "2J3uX8iRNng",
+      "title": "I Tested Opus 5 vs. Fable 5. What You Need to Know.",
+      "concepts": [
+        {
+          "name": "Comparing AI models",
+          "category": "ai-models",
+          "kid_explanation": "Different AI models are good at different things, so you test them on the same task to see which fits.",
+          "analogy": "Trying two different bikes on the same track to see which suits you.",
+          "demo_idea": "Give two teams the identical challenge and compare results, speed and effort."
+        },
+        {
+          "name": "Benchmarks vs real use",
+          "category": "ai-models",
+          "kid_explanation": "Benchmarks are test scores for AIs, but you should also try them on your own real tasks.",
+          "analogy": "A spelling test score doesn't show how good your storytelling is.",
+          "demo_idea": "Compare a quiz score with how well someone actually does a real-world task like giving directions."
+        },
+        {
+          "name": "Tokens and cost",
+          "category": "ai-models",
+          "kid_explanation": "AIs read and write in small word-pieces called tokens, and you pay per token, so cheaper tokens can save money.",
+          "analogy": "Like arcade tokens: each go costs a few tokens.",
+          "demo_idea": "Cut a sentence into word-piece 'tokens', count them and 'pay' a bead for each."
+        },
+        {
+          "name": "Verifying AI output",
+          "category": "agents",
+          "kid_explanation": "Always check what the AI made, because it can look right but still have mistakes.",
+          "analogy": "Double-checking your change at a shop.",
+          "demo_idea": "Hide 3 deliberate mistakes in a short story and have a partner find them."
+        },
+        {
+          "name": "Computer use",
+          "category": "agents",
+          "kid_explanation": "Some AIs can see the screen and use the mouse and keyboard, even to play a game like Snake.",
+          "analogy": "A remote-control car driven by someone watching through a camera.",
+          "demo_idea": "Guide a partner's hand on a drawing while they look only at a small window you describe."
+        }
+      ],
+      "key_takeaways": [
+        "Test models on your real tasks, not just benchmark scores.",
+        "Track cost, time and tokens to choose the right model.",
+        "Always verify what an AI produces."
+      ]
+    },
+    {
+      "id": "Ek1NBfnnTH0",
+      "title": "Steal My Exact AI OS Setup (5 simple tips)",
+      "concepts": [
+        {
+          "name": "Context failure modes",
+          "category": "memory-knowledge",
+          "kid_explanation": "An AI's background info can go wrong if it's wrong (poisoning), too much (bloat), confusing, or contradictory (clash).",
+          "analogy": "A backpack with a wrong map, too many books, a jumbled mess, or two maps that disagree.",
+          "demo_idea": "Give a friend directions with one wrong clue, too many clues, or two clashing clues and see which fails how."
+        },
+        {
+          "name": "Expertise vs situational context",
+          "category": "memory-knowledge",
+          "kid_explanation": "Some info is lasting know-how, while other info is about what's happening right now, and they should be stored separately.",
+          "analogy": "A recipe book (always true) versus today's shopping list (just for today).",
+          "demo_idea": "Sort cards of facts into 'always true' and 'true this week' boxes."
+        },
+        {
+          "name": "A routing file",
+          "category": "memory-knowledge",
+          "kid_explanation": "Instead of stuffing everything into one instruction file, it can act like a signpost pointing the AI to the right folder.",
+          "analogy": "A library's signs pointing to sections instead of every book piled at the entrance.",
+          "demo_idea": "Make a one-page 'map' of a toy box that says where each type of toy lives, then test if a friend can find things."
+        },
+        {
+          "name": "Auditing stale info",
+          "category": "memory-knowledge",
+          "kid_explanation": "Regularly check your AI's saved information and remove anything old or broken.",
+          "analogy": "Cleaning out the fridge and throwing away expired food.",
+          "demo_idea": "Review a class noticeboard and remove outdated notices, then note what changed."
+        }
+      ],
+      "key_takeaways": [
+        "Context can fail through poisoning, bloat, confusion or clash.",
+        "Separate lasting expertise from current situation info.",
+        "Use a main file as a signpost and audit for stale data often."
+      ]
+    },
+    {
+      "id": "vY0EzTP-7EA",
+      "title": "How I'd Make Money with Claude if my life depended on it",
+      "concepts": [
+        {
+          "name": "Why AI projects fail",
+          "category": "business-money",
+          "kid_explanation": "Lots of companies try AI but get nothing back because they don't connect it to a real problem.",
+          "analogy": "Buying a fancy toolbox but never fixing anything with it.",
+          "demo_idea": "List gadgets at home that are rarely used and discuss why they don't get used."
+        },
+        {
+          "name": "Helping people use AI well",
+          "category": "business-money",
+          "kid_explanation": "There's a big opportunity in helping companies actually get results from AI, not just selling them tools.",
+          "analogy": "A swimming coach is more useful than someone who only sells swimsuits.",
+          "demo_idea": "Teach a family member one useful AI trick and note if it saves them time."
+        },
+        {
+          "name": "Taking the first step",
+          "category": "business-money",
+          "kid_explanation": "The best way to start is to take one small practical step rather than planning forever.",
+          "analogy": "You learn to swim by getting in the shallow end, not by reading about water.",
+          "demo_idea": "Choose one tiny AI project and complete it in a single afternoon."
+        }
+      ],
+      "key_takeaways": [
+        "Most company AI pilots fail to deliver value.",
+        "Helping people get real results from AI is a big opportunity.",
+        "Start with one concrete step."
+      ]
+    },
+    {
+      "id": "8MEJen0nblQ",
+      "title": "Why Your AI Offer Isn't Selling, and How to Fix That",
+      "concepts": [
+        {
+          "name": "Vibe coding and the verification loop",
+          "category": "building-apps",
+          "kid_explanation": "Vibe coding is building apps by describing them to AI, but you still need a loop of testing and fixing.",
+          "analogy": "Describing a cake to a baker, tasting it, and asking for changes until it's right.",
+          "demo_idea": "Describe a drawing to a partner, check the result, give feedback, and repeat three rounds."
+        },
+        {
+          "name": "Being AI native",
+          "category": "ai-basics",
+          "kid_explanation": "Being AI native means using AI as a normal part of how you work every day, not as an extra.",
+          "analogy": "Like how people now use calculators without thinking, instead of doing big sums by hand.",
+          "demo_idea": "List daily tasks and circle which ones an AI helper could naturally be part of."
+        },
+        {
+          "name": "Selling the story, not the tech",
+          "category": "business-money",
+          "kid_explanation": "People care about how AI will make their life better, so tell that story instead of explaining the technology.",
+          "analogy": "An ice-cream van sells a sunny treat, not how the freezer works.",
+          "demo_idea": "Pitch the same gadget twice, once with technical facts and once with a story, and vote which is more convincing."
+        },
+        {
+          "name": "Handling tool overwhelm",
+          "category": "tools-skills",
+          "kid_explanation": "There are so many AI tools that it's better to pick a few and learn them well.",
+          "analogy": "A giant sweet shop: you can't eat everything, so choose a few favourites.",
+          "demo_idea": "From 20 pretend tool cards, pick 3 to 'master' for a class challenge and explain why."
+        },
+        {
+          "name": "Tokens as a measure of AI work",
+          "category": "ai-models",
+          "kid_explanation": "Companies measure how much AI they use in tokens, and heavy users can use millions a day.",
+          "analogy": "Like counting litres of fuel to see how much a car has been driven.",
+          "demo_idea": "Count words in a paragraph and estimate how many 'tokens' a day of homework help would use."
+        }
+      ],
+      "key_takeaways": [
+        "AI adoption often stalls on people and storytelling, not technology.",
+        "Building with AI still needs a testing and verification loop.",
+        "Focus on a few tools and sell the outcome, not the tech."
+      ]
+    },
+    {
+      "id": "eFOTQpbGcy8",
+      "title": "The $200K AI Job That Didn't Exist Last Year",
+      "concepts": [
+        {
+          "name": "New jobs created by AI",
+          "category": "ai-basics",
+          "kid_explanation": "AI removes some old jobs but also creates brand-new ones that didn't exist a year ago.",
+          "analogy": "When cars replaced horses, new jobs like mechanics appeared.",
+          "demo_idea": "Brainstorm jobs that exist now but didn't when grandparents were kids."
+        },
+        {
+          "name": "The builder trap",
+          "category": "business-money",
+          "kid_explanation": "Just building cool AI things isn't enough; understanding what people need matters more.",
+          "analogy": "A pharmacist hands out medicine, but a doctor first figures out what's wrong.",
+          "demo_idea": "Role-play doctor (asks questions) versus pharmacist (hands over pills) and discuss who solves the real problem."
+        },
+        {
+          "name": "A step-by-step learning roadmap",
+          "category": "ai-basics",
+          "kid_explanation": "You can reach a big goal by following a few clear steps in order.",
+          "analogy": "A treasure map with four marked stops to the prize.",
+          "demo_idea": "Draw a four-step roadmap to learn a new skill and tick off steps over a week."
+        }
+      ],
+      "key_takeaways": [
+        "AI is creating new roles inside companies.",
+        "Diagnosing problems matters more than just building tools.",
+        "A clear step-by-step plan helps you learn new AI skills."
+      ]
+    },
+    {
+      "id": "zyvdl__Ywfk",
+      "title": "Claude Code + Clay Makes Lead Generation Actually Fun",
+      "concepts": [
+        {
+          "name": "AI as an orchestrator",
+          "category": "agents",
+          "kid_explanation": "One AI can act as the boss that directs other tools to do their special jobs.",
+          "analogy": "An orchestra conductor who doesn't play every instrument but tells each player when to play.",
+          "demo_idea": "One kid 'conducts' others holding instruments or tools, only giving directions."
+        },
+        {
+          "name": "Waterfall data enrichment",
+          "category": "tools-skills",
+          "kid_explanation": "If one source can't find the info, the system tries the next one, and the next, until it finds an answer.",
+          "analogy": "Asking your mum, then your dad, then your older sister until someone knows where the remote is.",
+          "demo_idea": "Hide an answer in the third of four envelopes and open them in order until it's found."
+        },
+        {
+          "name": "Plugins and connecting accounts",
+          "category": "tools-skills",
+          "kid_explanation": "A plugin lets an AI use another service's powers once you connect your account.",
+          "analogy": "Adding an attachment to a vacuum cleaner so it can clean the stairs.",
+          "demo_idea": "Give a toy robot different 'attachment' cards and decide what each lets it do."
+        },
+        {
+          "name": "A goal prompt in plain English",
+          "category": "prompting",
+          "kid_explanation": "You can describe the whole job you want in everyday words, and the AI plans how to do it.",
+          "analogy": "Telling a helper 'set the table for six' instead of listing every fork.",
+          "demo_idea": "Write a single goal sentence for tidying a room and let a partner decide the steps."
+        },
+        {
+          "name": "Personalised messages at scale",
+          "category": "automation",
+          "kid_explanation": "AI can write a different, personal message for each person in a list, much faster than by hand.",
+          "analogy": "Writing a party invitation for every guest that mentions something special about them.",
+          "demo_idea": "Make one template invite, then fill in personal details for five friends and compare time."
+        }
+      ],
+      "key_takeaways": [
+        "One AI can orchestrate other tools using plain-English goals.",
+        "Waterfall lookups try several sources to fill in missing data.",
+        "Automation makes personalised messages quick and cheap."
+      ]
+    },
+    {
+      "id": "jdbOVepEtUE",
+      "title": "Claude Code for Non-Coders (6 Hour Course)",
+      "concepts": [
+        {
+          "name": "Models vs context",
+          "category": "ai-basics",
+          "kid_explanation": "The model is the AI's brain, and context is the information you give it; both matter for good results.",
+          "analogy": "A clever chef (model) still needs the right ingredients (context) to make a good meal.",
+          "demo_idea": "Ask a friend to draw 'a pet', then again with details (colour, size, name) and compare."
+        },
+        {
+          "name": "Context windows and handoffs",
+          "category": "memory-knowledge",
+          "kid_explanation": "An AI can only hold so much in mind at once, so for long jobs you write a handoff note for a fresh session.",
+          "analogy": "A whiteboard that gets full: you write a summary on a sticky note before wiping it.",
+          "demo_idea": "Remember a growing list of words until you can't, then write a short summary note and start fresh."
+        },
+        {
+          "name": "Skills and sub-agents",
+          "category": "tools-skills",
+          "kid_explanation": "Skills are saved instructions for repeat jobs, and sub-agents are helper AIs you send off to do one part.",
+          "analogy": "A recipe book (skills) and sending a sibling to fetch ingredients (sub-agent).",
+          "demo_idea": "Write a skill card for making a sandwich and send a 'sub-agent' to collect the ingredients."
+        },
+        {
+          "name": "Second brain",
+          "category": "memory-knowledge",
+          "kid_explanation": "A second brain is an organised collection of your notes the AI can look through to remember things for you.",
+          "analogy": "A well-labelled scrapbook of everything you've learned.",
+          "demo_idea": "Build a mini filing box of topic cards, then ask a partner to answer a question using only the box."
+        },
+        {
+          "name": "Scheduled automations",
+          "category": "automation",
+          "kid_explanation": "You can set an AI job to run by itself on a schedule, like a research report every morning.",
+          "analogy": "A sprinkler timer that waters the garden every day at 6am.",
+          "demo_idea": "Set a daily alarm that reminds you to check the weather and record it for a week."
+        },
+        {
+          "name": "Permissions and secret keys",
+          "category": "safety-ethics",
+          "kid_explanation": "API keys are like passwords for tools, so you keep them secret and only give the AI the permissions it needs.",
+          "analogy": "A hotel key card that opens only your room, not every room.",
+          "demo_idea": "Make pretend key cards with different access levels and decide which rooms each can open."
+        }
+      ],
+      "key_takeaways": [
+        "Good results need both a capable model and the right context.",
+        "Skills, sub-agents, memory and automations build a personal AI system.",
+        "Keep keys secret, limit permissions and always verify output."
+      ]
+    }
+  ]
+}

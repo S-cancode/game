@@ -1,0 +1,229 @@
+{
+  "videos": [
+    {
+      "id": "X-pbJWKmwi0",
+      "title": "Build & Sell with Codex (5+ Hour Course)",
+      "concepts": [
+        {
+          "name": "Coding agent (AI helper that acts)",
+          "category": "agents",
+          "kid_explanation": "A coding agent is an AI you talk to in normal words, and instead of just chatting back it actually does jobs on your computer, like making files, websites or videos.",
+          "analogy": "A robot helper in a workshop: you say what you want built and it walks to the shelves, picks up tools and builds it.",
+          "demo_idea": "Player gives a spoken-style command card to a workshop robot, which then physically fetches blocks and stacks them into the requested shape."
+        },
+        {
+          "name": "The agent loop",
+          "category": "agents",
+          "kid_explanation": "An agent works in a circle: it thinks, uses a tool, looks at what happened, then thinks again, over and over until the job is done.",
+          "analogy": "A marble running around a looping track with stations: Think, Use Tool, Check, Answer, then back to Think.",
+          "demo_idea": "Build a marble loop track; each lap the marble passes a station that adds one piece to a tower until the tower matches the target."
+        },
+        {
+          "name": "Projects as a home base",
+          "category": "memory-knowledge",
+          "kid_explanation": "A project is just a folder full of files about you and your work, so the AI already knows your stuff every time you come back.",
+          "analogy": "A labelled backpack you always carry to school with all your notes inside, instead of starting with an empty bag each day.",
+          "demo_idea": "Two robots try the same quiz: one with an empty backpack, one with a full backpack of note-blocks; the full one answers faster and better."
+        },
+        {
+          "name": "Rule book file (agents.md)",
+          "category": "memory-knowledge",
+          "kid_explanation": "A simple text file of rules the AI reads first, before it even reads your message, telling it who you are and where things are kept.",
+          "analogy": "A welcome sign and map at the entrance of a theme park that every visitor reads before going in.",
+          "demo_idea": "Player writes rule signs at a gate; a robot walking through reads them and then follows the map to the right building to fetch an item."
+        },
+        {
+          "name": "Second brain and connected knowledge",
+          "category": "memory-knowledge",
+          "kid_explanation": "When all your notes are linked together by how they relate, the AI can find answers by following the links, like a web of ideas.",
+          "analogy": "A glowing 3D brain made of balls (ideas) joined by strings (connections).",
+          "demo_idea": "Player connects floating idea-balls with springy strings; tugging one ball shows which other ideas move with it."
+        },
+        {
+          "name": "Tokens",
+          "category": "ai-models",
+          "kid_explanation": "AI reads and writes in small chunks called tokens, about three quarters of a word each, and you pay for every chunk going in and coming out.",
+          "analogy": "Sentences built from little LEGO bricks, where even a full stop or comma is its own brick.",
+          "demo_idea": "Chop a sentence into bricks and drop them on a scale; see that the answer pile (output) costs more coins per brick than the question pile (input)."
+        },
+        {
+          "name": "Picking models and effort",
+          "category": "ai-models",
+          "kid_explanation": "Some AI brains are stronger but cost more and use up your allowance faster, and you can also turn the thinking effort up or down, so pick the smallest one that does the job well.",
+          "analogy": "Choosing between a bicycle, a car or a rocket to go to the shop next door: the rocket works but wastes fuel.",
+          "demo_idea": "Deliver packages with vehicles of different power and fuel cost; score is best when you use the cheapest vehicle that still arrives on time."
+        },
+        {
+          "name": "Permissions and safety modes",
+          "category": "safety-ethics",
+          "kid_explanation": "You decide how much the AI may do by itself: ask before everything, ask only for risky things, or full freedom, and more freedom means more trust is needed.",
+          "analogy": "Gates on a playground with a lock, a doorbell, or wide open.",
+          "demo_idea": "A robot walks toward areas with gates; the player sets each gate to locked, ask-first or open, and sees what happens when the robot reaches a risky area like a delete-bin."
+        },
+        {
+          "name": "Skills as recipes",
+          "category": "tools-skills",
+          "kid_explanation": "A skill is a saved recipe that teaches the AI how to do a job the same good way every time.",
+          "analogy": "A recipe card for chocolate chip pancakes that makes the same tasty stack every time you follow it.",
+          "demo_idea": "Follow a recipe card to stack pancake discs in the right order; change one line on the card (cook less) and watch the result improve."
+        },
+        {
+          "name": "Start from the finished example",
+          "category": "prompting",
+          "kid_explanation": "It is easier to show the AI a finished thing you love and work backwards to the steps than to describe it vaguely.",
+          "analogy": "Saying just 'chicken' might get you a sandwich; showing a photo of chicken parmesan gets you exactly that.",
+          "demo_idea": "Player is shown a finished block sculpture and must take it apart layer by layer to write the build steps, then a robot rebuilds it from those steps."
+        },
+        {
+          "name": "One job, one trigger",
+          "category": "tools-skills",
+          "kid_explanation": "Each skill should do one clear job and have one clear signal that starts it, so the AI knows exactly when to use it.",
+          "analogy": "A wall of big buttons, each labelled for one single machine, instead of one confusing button that does everything.",
+          "demo_idea": "Press labelled buttons to start separate machines (toaster, fan, lamp); a mystery do-everything button causes chaos by comparison."
+        },
+        {
+          "name": "Predictable vs judgment tasks",
+          "category": "automation",
+          "kid_explanation": "Some jobs follow exact rules and always go the same way, while others need thinking and choices; use strict steps for the first kind and let AI decide for the second.",
+          "analogy": "A marble in a straight tube always lands in the same cup, but a ball bouncing through pinball pegs needs aiming.",
+          "demo_idea": "Compare a tube chute (same result every time) with a Plinko board (different each time); sort jobs into the right machine."
+        },
+        {
+          "name": "Checking your own work",
+          "category": "agents",
+          "kid_explanation": "Good agents look at what they made, find mistakes and fix them before saying they are done.",
+          "analogy": "A builder who steps back, looks at the wall with a spirit level, and fixes the wonky brick.",
+          "demo_idea": "Build a tower, then use a level tool to spot tilted blocks and fix them before the wind test blows it over."
+        },
+        {
+          "name": "Feedback makes skills better (bike method)",
+          "category": "tools-skills",
+          "kid_explanation": "Every time you use a skill you tell it what was good and bad and update it, like learning to ride a bike with training wheels that come off slowly, but you still wear a helmet.",
+          "analogy": "A bike that loses its training wheels and elbow pads step by step as the rider gets better, but keeps the helmet.",
+          "demo_idea": "Ride a physics bike course; after each run give feedback that adjusts balance, and unlock removing training wheels once runs are steady."
+        },
+        {
+          "name": "Goals the agent chases",
+          "category": "agents",
+          "kid_explanation": "You can give the AI a clear goal and it keeps trying different ways until it reaches it; the more measurable the goal, the better.",
+          "analogy": "A robot vacuum that keeps going until the floor counter shows 100 percent clean.",
+          "demo_idea": "Set a target like 'stack 20 blocks'; the robot keeps retrying around obstacles until the counter hits 20."
+        },
+        {
+          "name": "Sub-agents working in parallel",
+          "category": "agents",
+          "kid_explanation": "A main AI can send out helper AIs to do different parts at the same time and then report back.",
+          "analogy": "A team captain sending teammates to fetch different ingredients from different shops at once.",
+          "demo_idea": "Split a treasure hunt among several mini-robots that search different rooms simultaneously and bring items back to the captain."
+        },
+        {
+          "name": "Plugins and connections",
+          "category": "tools-skills",
+          "kid_explanation": "Plugins plug the AI into your other apps like email, calendars or drawing tools so it can use them for you.",
+          "analogy": "Plugging different attachments into a power drill: a sander, a screwdriver, a mixer.",
+          "demo_idea": "Snap tool heads onto a robot arm to unlock new actions like painting, sending letters or reading a calendar board."
+        },
+        {
+          "name": "APIs and secret keys",
+          "category": "tools-skills",
+          "kid_explanation": "An API is a service window where programs ask another company's computer to do something, and a secret key is the password that proves it is you, so never share it.",
+          "analogy": "A shop hatch you knock on with a special key card; the shopkeeper hands over what you ordered.",
+          "demo_idea": "Insert a key card into a hatch to order a video or picture; try with no card or a shared card and the hatch refuses or gets locked."
+        },
+        {
+          "name": "Browser and computer use",
+          "category": "tools-skills",
+          "kid_explanation": "The AI can look at the screen, move a mouse and click buttons like a person, which is handy when there is no plugin for a website or app.",
+          "analogy": "A robot hand holding a real computer mouse and looking at the screen through its camera eyes.",
+          "demo_idea": "Guide a robot hand to click the correct glowing buttons on a giant 3D screen using only what it can see."
+        },
+        {
+          "name": "Scheduled tasks and routines",
+          "category": "automation",
+          "kid_explanation": "You can set the AI to do a job automatically at certain times, like every morning, without you asking.",
+          "analogy": "An alarm clock that also pours your cereal at 6 am.",
+          "demo_idea": "Set a clock in a Rube Goldberg machine so at the chosen time it triggers a chain that delivers a morning note."
+        },
+        {
+          "name": "Triggers and webhooks",
+          "category": "automation",
+          "kid_explanation": "Some automations start when something happens, like someone filling in a form, instead of at a set time.",
+          "analogy": "A doorbell that rings a bell inside and wakes a helper when someone presses it.",
+          "demo_idea": "A visitor presses a big button on a form stand, which sends a ball down a chute that rings a bell and delivers a message card."
+        },
+        {
+          "name": "Deploying to the cloud",
+          "category": "building-apps",
+          "kid_explanation": "Things you build start on your own computer, but you can put them online so others can use them and they keep running when your computer is off.",
+          "analogy": "Moving a lemonade stand from your bedroom to the town square where everyone can visit.",
+          "demo_idea": "Carry a built model from a small room through a portal to a big public plaza where visitor characters start using it."
+        },
+        {
+          "name": "Copies to test safely (worktrees and branches)",
+          "category": "building-apps",
+          "kid_explanation": "You can make a copy of your project to try risky changes, and only merge it back if it works.",
+          "analogy": "Building a test version of your sandcastle next to the real one before changing the real one.",
+          "demo_idea": "Duplicate a block bridge, test a heavier design on the copy, and only merge it into the main bridge if it holds the weight."
+        },
+        {
+          "name": "Brand guidelines and style",
+          "category": "building-apps",
+          "kid_explanation": "Giving the AI your colours, fonts, logo and words you dislike makes everything it makes look and sound like it came from you.",
+          "analogy": "A team kit: every player wears the same colours and badge so you know who they play for.",
+          "demo_idea": "Paint items with a style stamp; unstamped items look random, stamped ones match the team colours."
+        },
+        {
+          "name": "Design for the right person",
+          "category": "building-apps",
+          "kid_explanation": "A good website fits who will use it: flashy 3D for a teen buying headphones, calm and simple for a grandparent buying medicine.",
+          "analogy": "Choosing a birthday cake: a dinosaur cake for a 6 year old, a plain elegant one for grandma.",
+          "demo_idea": "Decorate rooms for different visitor characters; each visitor smiles or frowns depending on whether the style suits them."
+        },
+        {
+          "name": "Try different AIs and compare",
+          "category": "ai-models",
+          "kid_explanation": "Different AI models are better at different jobs, so run the same task on several and compare the quality, time and cost.",
+          "analogy": "A race between different cars on the same track, timing each and checking how much fuel each used.",
+          "demo_idea": "Run the same build challenge with three robot types and display a scoreboard of quality, time and coins spent."
+        },
+        {
+          "name": "Fix the real bottleneck",
+          "category": "business-money",
+          "kid_explanation": "To help a business, find the one thing that is slowing everything down and fix that first, instead of building whatever looks cool.",
+          "analogy": "The narrow neck of a bottle that limits how fast water pours, no matter how big the bottle.",
+          "demo_idea": "Pour balls through pipes of different widths; widening any pipe except the narrowest one does not speed things up."
+        },
+        {
+          "name": "Measure one number to prove it worked",
+          "category": "business-money",
+          "kid_explanation": "Pick one number to improve, like appointments per week, write down where it starts and where you want it, and show the change so people see your work helped.",
+          "analogy": "A height chart on the wall showing how much you have grown.",
+          "demo_idea": "A meter rises as the player's machine does its job; the level is won when the needle passes the target line."
+        },
+        {
+          "name": "Price by value, not by hours",
+          "category": "business-money",
+          "kid_explanation": "Charge based on how much your work helps someone, not how long it took you, otherwise being fast gets you paid less.",
+          "analogy": "A lawn mower who buys a fancy truck cannot charge double for the same lawn; the lawn's value did not change.",
+          "demo_idea": "A see-saw balancing cost (floor), price and value (ceiling); the player places the price block where the customer still gets a much bigger value back."
+        },
+        {
+          "name": "Clear milestones and a backlog",
+          "category": "business-money",
+          "kid_explanation": "Split big projects into checkpoints that anyone can clearly check as done, and save extra wishes on a list for later.",
+          "analogy": "Checkpoint flags on a race course, plus a jar where new ideas are saved for the next race.",
+          "demo_idea": "Race past flags that only count if a clear test passes; extra requests pop up and the player drops them into a later-jar instead of blocking the race."
+        }
+      ],
+      "key_takeaways": [
+        "You can build real things with an AI agent just by describing them in plain words, no coding background needed.",
+        "Give the AI a home base of organised files, rules and memories so it knows you and gets smarter over time.",
+        "Turn good results into reusable skills, keep each skill focused, and improve it with feedback after every run.",
+        "Match the tool to the job: cheaper models and fixed-rule automations for predictable tasks, powerful agents for judgment-heavy work.",
+        "Let agents check their own work and test things hard before real people rely on them; guard secret keys and choose safe permission levels.",
+        "Connect apps, schedule routines and use triggers so work happens automatically, and move finished tools online so they keep running.",
+        "When helping businesses, find the real bottleneck, measure one number to prove results, price by value, and use clear milestones."
+      ]
+    }
+  ]
+}

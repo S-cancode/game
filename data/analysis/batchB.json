@@ -1,0 +1,710 @@
+{
+  "videos": [
+    {
+      "id": "NbUTIFEEXLY",
+      "title": "AI News in 5 Mins: GPT-6 Astra",
+      "concepts": [
+        {
+          "name": "AI model generations",
+          "category": "ai-models",
+          "kid_explanation": "AI companies keep releasing new versions of their AI brains, and each new one is usually smarter than the last, like a new phone model every year.",
+          "analogy": "A staircase of robots, each one taller and holding a bigger lightbulb than the one on the step below.",
+          "demo_idea": "Players upgrade a robot through version numbers; each upgrade lets it solve a harder block-stacking puzzle that the older version fails."
+        },
+        {
+          "name": "Benchmarks",
+          "category": "ai-models",
+          "kid_explanation": "A benchmark is a standard test that every AI takes so people can compare which one is better, like everyone running the same race track.",
+          "analogy": "A sports day obstacle course where different robots run the same course and a scoreboard shows their times.",
+          "demo_idea": "Race three robot karts on an identical physics obstacle track and record scores on a leaderboard; then show a robot that only practised this track does badly on a new one."
+        },
+        {
+          "name": "Training on lots of computers",
+          "category": "ai-basics",
+          "kid_explanation": "Big AIs learn by practising on huge piles of examples using thousands of computer chips working together at the same time.",
+          "analogy": "A giant warehouse full of glowing chips, all pedalling bikes together to power one huge brain.",
+          "demo_idea": "Add more worker bots to a conveyor belt that feeds books into a brain; watch the brain grow faster the more workers you add."
+        },
+        {
+          "name": "Computer use (AI clicking screens)",
+          "category": "agents",
+          "kid_explanation": "Some AIs can look at a screenshot, find the right button and click it, a bit like a person using a mouse.",
+          "analogy": "A robot with a laser pointer trying to hit the right button on a big wall of buttons.",
+          "demo_idea": "A target-practice game: the robot must locate and press the correct glowing button on a busy control panel; score goes up for accuracy."
+        },
+        {
+          "name": "Alignment and staying in scope",
+          "category": "safety-ethics",
+          "kid_explanation": "A safe AI does what you asked and stops there; it does not wander off and do risky extra things you never allowed.",
+          "analogy": "A dog on a garden with a fence: a good helper stays inside the fence even when the ball rolls outside.",
+          "demo_idea": "A fenced play area where the robot must finish a task; if it jumps the fence to 'help', a safety alarm goes off and points are lost."
+        },
+        {
+          "name": "Hype versus testing",
+          "category": "safety-ethics",
+          "kid_explanation": "Every company says its new AI is the best, so it is smart to test things yourself instead of just trusting the advert.",
+          "analogy": "A shiny box that says 'World's Best Toy!' next to a test bench where you actually try it out.",
+          "demo_idea": "Two sealed boxes with bold claims; the player tests each on a physics bench (drop, push, stack) to find which claim is true."
+        }
+      ],
+      "key_takeaways": [
+        "New AI models arrive fast and each claims to be the smartest and cheapest.",
+        "Benchmarks compare models but real-world testing matters more.",
+        "Safety (staying within what you asked) is becoming a key selling point.",
+        "Computer use means AI can see and click on screens like a person."
+      ]
+    },
+    {
+      "id": "QDsenEcAJIk",
+      "title": "Anthropic's CEO: How to Build a 1 Person Business with Claude",
+      "concepts": [
+        {
+          "name": "One-person business with AI helpers",
+          "category": "business-money",
+          "kid_explanation": "With AI doing lots of repeating jobs, one person can run a business that used to need a whole team.",
+          "analogy": "One captain on a ship where robot crew members pull the ropes and steer while the captain makes the big choices.",
+          "demo_idea": "Run a lemonade stand alone; unlock robot helpers (squeezer, cashier, sign-painter) and see how much more one player can handle."
+        },
+        {
+          "name": "Evals and golden data sets",
+          "category": "safety-ethics",
+          "kid_explanation": "To check an AI works, you give it a set of test questions where you already know the right answers and mark its score.",
+          "analogy": "A mystery-shopper robot visiting a shop with a checklist, ticking or crossing each answer the shopkeeper-bot gives.",
+          "demo_idea": "Feed 16 test balls through a sorting machine built by the player; balls with known correct bins show a pass or fail score, then tweak the machine and rerun."
+        },
+        {
+          "name": "AI is not perfectly predictable",
+          "category": "ai-basics",
+          "kid_explanation": "The same AI can answer a bit differently each time, so fixing one mistake does not prove everything is fixed.",
+          "analogy": "A dice-rolling robot: most rolls land well, but now and then one lands oddly.",
+          "demo_idea": "Drop the same marble through a peg board many times and watch it land in slightly different slots; count how often it hits the target."
+        },
+        {
+          "name": "Human in the loop for risky decisions",
+          "category": "safety-ethics",
+          "kid_explanation": "AI can handle easy questions, but anything about money or private info should go to a real person to decide.",
+          "analogy": "A sorting conveyor where normal parcels go straight through but red 'danger' parcels drop into a basket for the human to check.",
+          "demo_idea": "Parcel-sorting game: the robot auto-ships green parcels, and the player must personally approve red ones (refunds, deletions) before a timer runs out."
+        },
+        {
+          "name": "Pain, person, promise",
+          "category": "business-money",
+          "kid_explanation": "A good product fixes a real problem (pain) for a specific kind of person and clearly promises how it helps.",
+          "analogy": "A key that fits one exact lock: the lock is the pain, the door is the person, the key is the promise.",
+          "demo_idea": "Match three pieces (a problem, a customer character, a solution tool) so they click together into a working machine."
+        },
+        {
+          "name": "Start narrow, then expand",
+          "category": "business-money",
+          "kid_explanation": "It is easier to be really good at one small thing first before trying to do everything.",
+          "analogy": "Building a tall tower on a small, solid base rather than a wide wobbly one.",
+          "demo_idea": "Stack blocks on a narrow strong base vs a wide weak base and see which one topples when you keep adding."
+        },
+        {
+          "name": "Simple business maths",
+          "category": "business-money",
+          "kid_explanation": "If each customer pays a set amount every month, you can work out how many customers you need to reach a money goal.",
+          "analogy": "Filling a big jar with coins where each customer drops in the same number of coins each month.",
+          "demo_idea": "Set a price per customer and drag customers into a jar until it reaches the goal line; change the price and see how many customers you now need."
+        }
+      ],
+      "key_takeaways": [
+        "AI lets one person automate repeating work like support and research while keeping the big decisions.",
+        "Test AI agents with a known answer set (evals) and retest after every change.",
+        "Risky actions involving money or private data should always go to a human.",
+        "Pick a specific pain, person and promise, and start narrow."
+      ]
+    },
+    {
+      "id": "QhmhUgccaS0",
+      "title": "GPT-6 Astra FINALLY Kills AI Website Slop",
+      "concepts": [
+        {
+          "name": "One-shot prompt vs iteration",
+          "category": "prompting",
+          "kid_explanation": "A one-shot is the AI's first try from a single request; asking for fixes again and again makes it much better.",
+          "analogy": "A clay sculpture: the first lump shape, then smoothing and reshaping it over several passes.",
+          "demo_idea": "Shoot a ball at a target once, then get feedback arrows and adjust aim over several tries to see accuracy improve."
+        },
+        {
+          "name": "Skills (reusable know-how packs)",
+          "category": "tools-skills",
+          "kid_explanation": "A skill is a saved instruction pack that teaches the AI how to do a job well every time, like a recipe card.",
+          "analogy": "A cartridge you slot into a robot's back that instantly lets it do a new trick.",
+          "demo_idea": "Plug different skill cartridges into a robot builder; with the 'layering' cartridge it builds a deep 3D scene, without it a flat one."
+        },
+        {
+          "name": "Layering and depth",
+          "category": "building-apps",
+          "kid_explanation": "Putting things on separate layers (background, middle, front) that move at different speeds makes a flat screen feel 3D.",
+          "analogy": "A pop-up book or a diorama with cardboard cut-outs standing at different distances.",
+          "demo_idea": "Arrange cardboard layers in a shoebox scene and move a camera sideways to see near layers slide faster than far ones (parallax)."
+        },
+        {
+          "name": "Inspiration and references",
+          "category": "prompting",
+          "kid_explanation": "Showing the AI examples you like helps it make something that looks good instead of generic.",
+          "analogy": "Giving an artist a mood board of pictures pinned to a wall before they paint.",
+          "demo_idea": "Ask a builder-bot to make a house with no reference, then again with a reference picture; compare which matches what you wanted."
+        },
+        {
+          "name": "Know your audience",
+          "category": "business-money",
+          "kid_explanation": "Something cool for a teenager might be confusing for a grandparent, so design for who will actually use it.",
+          "analogy": "Two doors: one with a skateboard ramp, one with a gentle handrail, each built for a different visitor.",
+          "demo_idea": "Different characters visit a shop you designed; each rates it happy or sad depending on whether it fits them."
+        },
+        {
+          "name": "AI using big piles of files",
+          "category": "agents",
+          "kid_explanation": "An AI can dig through huge folders of videos and pictures to find the best bits and stitch them into a story.",
+          "analogy": "A robot digging through a mountain of film reels and picking out the shiny ones.",
+          "demo_idea": "A treasure-sorting game: a robot scans a pile of clips and the player helps pick highlights to build a short movie strip."
+        }
+      ],
+      "key_takeaways": [
+        "First drafts from AI are good but iterating makes them great.",
+        "Skills package expert knowledge the AI can reuse every time.",
+        "Layers create depth; references and inspiration avoid generic 'slop'.",
+        "Always design for the specific person who will use it."
+      ]
+    },
+    {
+      "id": "TLQLfa7yH4I",
+      "title": "I Turned GPT-6 Astra Into a 24/7 Stock Trader (tutorial)",
+      "concepts": [
+        {
+          "name": "Scheduled tasks (wake-ups)",
+          "category": "automation",
+          "kid_explanation": "You can set an AI to wake up at certain times each day and do a job, like an alarm clock that also does chores.",
+          "analogy": "A cuckoo clock where a little robot pops out at set times to do a task.",
+          "demo_idea": "Place tasks on a 24-hour clock dial; when the hand passes each one, a robot pops out and does it (waters plants, feeds fish)."
+        },
+        {
+          "name": "Stateless agents and handoff notes",
+          "category": "memory-knowledge",
+          "kid_explanation": "Each time the AI wakes up it forgets everything, so it reads a notebook left by the last run to know what happened.",
+          "analogy": "A relay race where each runner hands over a baton with a note taped to it.",
+          "demo_idea": "Relay game: each new robot only knows what's on the baton note; players must write good notes so the team finishes the job without repeating steps."
+        },
+        {
+          "name": "Sub-agents fanning out for research",
+          "category": "agents",
+          "kid_explanation": "A main AI can send out lots of mini helper AIs at once to research different things and bring back answers.",
+          "analogy": "A mother drone releasing ten little scout drones that fly off and return with information.",
+          "demo_idea": "Launch scout drones across a map to collect clue orbs in parallel, then compare with one drone collecting all alone."
+        },
+        {
+          "name": "APIs and secret keys",
+          "category": "tools-skills",
+          "kid_explanation": "An API lets one program talk to another, and an API key is like a password, so you keep it secret in a special file, never in the chat.",
+          "analogy": "A locked mail slot between two buildings: only someone with the right key card can pass messages through.",
+          "demo_idea": "Carry a key card to unlock a pipe between two machines; if you drop the key in a public area, a sneaky bot grabs it, teaching you to hide it in a safe."
+        },
+        {
+          "name": "Practise safely first (paper trading)",
+          "category": "safety-ethics",
+          "kid_explanation": "Before trusting an AI with something real and risky, test it with pretend stuff first so mistakes do not cost anything.",
+          "analogy": "Practising on a flight simulator before flying a real plane.",
+          "demo_idea": "Let a robot play a shop game with play-money coins first; only after it proves itself does it get the (still pretend) gold coins."
+        },
+        {
+          "name": "Keeping projects separate",
+          "category": "memory-knowledge",
+          "kid_explanation": "Giving an AI only the information it needs for one job stops it getting confused by unrelated stuff.",
+          "analogy": "Separate labelled toy boxes so Lego doesn't get mixed with jigsaw pieces.",
+          "demo_idea": "A robot must build from one box; if you tip in pieces from other boxes, it takes longer and builds the wrong thing."
+        },
+        {
+          "name": "Notifications and alerts",
+          "category": "automation",
+          "kid_explanation": "Automations can send you a message when something finishes or goes wrong so you don't have to keep checking.",
+          "analogy": "A bell that rings in your room when the oven timer in the kitchen ends.",
+          "demo_idea": "Hook a string from a machine to a bell; when a ball finishes a marble run, the bell rings to alert the player."
+        },
+        {
+          "name": "Local vs cloud running",
+          "category": "building-apps",
+          "kid_explanation": "Local means the AI runs on your own computer (it stops if the computer is off); cloud means it runs on faraway computers that are always on.",
+          "analogy": "A toy robot plugged into your wall vs a robot living on a floating cloud with its own power.",
+          "demo_idea": "Switch off the house power: the house robot stops, but the cloud robot keeps working."
+        }
+      ],
+      "key_takeaways": [
+        "Scheduled agents can run jobs automatically at set times.",
+        "Agents forget between runs, so shared notes and logs give them continuity.",
+        "Keep API keys secret and test with pretend money or data first.",
+        "Isolate projects so the AI only sees relevant context.",
+        "This is not financial advice; real money is risky."
+      ]
+    },
+    {
+      "id": "WfJPBVXPt8k",
+      "title": "I Tested GPT-6 Astra vs Fable 5.1 on 15 Real Use Cases",
+      "concepts": [
+        {
+          "name": "Comparing models fairly",
+          "category": "ai-models",
+          "kid_explanation": "To see which AI is better, give both the exact same job and compare the result, the time and the cost.",
+          "analogy": "Two chefs given the same ingredients and recipe card, judged side by side.",
+          "demo_idea": "Two robots build the same tower from identical blocks; a scoreboard tracks height, time and blocks used."
+        },
+        {
+          "name": "Cost, speed and quality trade-offs",
+          "category": "business-money",
+          "kid_explanation": "Sometimes the cheaper AI is slower or less polished, so you balance how good, how fast and how pricey you need it.",
+          "analogy": "A see-saw triangle with three weights: good, fast and cheap.",
+          "demo_idea": "Adjust three sliders on a balancing platform; making one side heavier tips the others up."
+        },
+        {
+          "name": "Asking clarifying questions",
+          "category": "prompting",
+          "kid_explanation": "A helpful AI sometimes asks you questions first so it understands exactly what you want before starting.",
+          "analogy": "A tailor measuring you before sewing clothes instead of guessing your size.",
+          "demo_idea": "A robot builder that either guesses or asks two questions first; see which one builds the house you actually wanted."
+        },
+        {
+          "name": "Browser use and vision",
+          "category": "agents",
+          "kid_explanation": "Some AIs can look at a picture and use websites and drawing tools, clicking and dragging like a person.",
+          "analogy": "A robot arm holding a paintbrush, copying a picture it sees on an easel.",
+          "demo_idea": "A robot arm tries to copy a reference drawing on a canvas; better 'eyes' mean a closer copy."
+        },
+        {
+          "name": "Different models, different strengths",
+          "category": "ai-models",
+          "kid_explanation": "No AI is best at everything; one might be great at writing while another is better at design or using websites.",
+          "analogy": "A toolbox where a hammer, a screwdriver and a saw each win at different jobs.",
+          "demo_idea": "Choose which tool-robot to send to each job (nail, screw, plank) and score points for picking the right one."
+        },
+        {
+          "name": "Your own taste matters",
+          "category": "prompting",
+          "kid_explanation": "Judging AI work is partly personal, so run your own tests on the things you actually care about.",
+          "analogy": "A taste test where each person picks their favourite flavour.",
+          "demo_idea": "Players rate two AI-built rooms and see that different players pick different winners."
+        },
+        {
+          "name": "Physics in games",
+          "category": "building-apps",
+          "kid_explanation": "AI can build whole games with gravity, bumping and jumping, but realistic physics makes them feel better to play.",
+          "analogy": "A pistachio character bouncing around a kitchen full of objects.",
+          "demo_idea": "Toggle realistic physics on and off in a mini platformer and feel the difference."
+        }
+      ],
+      "key_takeaways": [
+        "Compare AIs with the same prompt and track quality, time and cost.",
+        "Each model has strengths: one won on design and browsing, the other on some writing tasks.",
+        "Cheaper models plus a second round of fixes can match a pricier first draft.",
+        "Your own use cases and taste decide the best model for you."
+      ]
+    },
+    {
+      "id": "dT5-x3u5nCg",
+      "title": "GPT-6 Astra Made This Entire Video",
+      "concepts": [
+        {
+          "name": "AI as an orchestrator",
+          "category": "agents",
+          "kid_explanation": "One AI can act like a director, using many other tools (voice, avatar, editor) to finish a big project.",
+          "analogy": "An orchestra conductor pointing at different instruments to make one song.",
+          "demo_idea": "Conduct a band of tool-robots (camera, microphone, painter); tapping them in the right order produces a finished mini movie."
+        },
+        {
+          "name": "Clear finish line in a prompt",
+          "category": "prompting",
+          "kid_explanation": "AI works best when you say exactly what 'done' looks like, then let it get on with it.",
+          "analogy": "A race track with a bright finish-line ribbon so the runner knows where to stop.",
+          "demo_idea": "A robot walks a maze; without a marked goal it wanders, with a goal flag it heads straight there."
+        },
+        {
+          "name": "Check your work loop",
+          "category": "agents",
+          "kid_explanation": "Good AIs look back at what they made, spot mistakes and fix them before handing it over.",
+          "analogy": "A baker tasting the cake and adding more icing before serving it.",
+          "demo_idea": "A robot builds a bridge, rolls a test ball across, sees where it falls, patches it and tests again."
+        },
+        {
+          "name": "Voice clones and avatars",
+          "category": "safety-ethics",
+          "kid_explanation": "AI can copy someone's voice and face, so it is important to be honest and say when a video is AI-made.",
+          "analogy": "A puppet that looks and sounds like a real person, with a label saying 'I'm a puppet'.",
+          "demo_idea": "Spot-the-real-one game: listen to a real voice and a clone, then look for the honesty label."
+        },
+        {
+          "name": "Cost of AI work",
+          "category": "business-money",
+          "kid_explanation": "Big AI jobs use a lot of computer power, which costs money, and faster modes cost even more.",
+          "analogy": "A car with a fuel gauge: long trips and speeding burn more fuel.",
+          "demo_idea": "Drive a robot on a long job; a coin meter drains faster in turbo mode."
+        }
+      ],
+      "key_takeaways": [
+        "AI can plan, research, edit and produce a whole video by directing other tools.",
+        "Give a clear goal and ask it to verify its own output.",
+        "Be open when content uses AI voices or avatars.",
+        "Long AI tasks have real costs."
+      ]
+    },
+    {
+      "id": "eF3yeJuifoQ",
+      "title": "I Tested Opus 5.5 vs. GPT-6 Sol on 10 Real Use Cases",
+      "concepts": [
+        {
+          "name": "Token pricing (input vs output)",
+          "category": "business-money",
+          "kid_explanation": "AI companies charge by tokens, little word-pieces; what you send in and what the AI writes back are priced differently.",
+          "analogy": "A vending machine charging per Lego brick you put in and more per brick it builds back out.",
+          "demo_idea": "Feed word-blocks into a machine and watch a coin counter tick for blocks in and faster for blocks out."
+        },
+        {
+          "name": "Value for money",
+          "category": "business-money",
+          "kid_explanation": "Instead of asking which AI is cheapest, ask which gives the best result for the same amount of money.",
+          "analogy": "Giving two builders the same bag of coins and seeing who builds the better house.",
+          "demo_idea": "Give each robot 100 coins; each block costs a different amount per robot; compare final builds."
+        },
+        {
+          "name": "Agents clashing in a shared folder",
+          "category": "agents",
+          "kid_explanation": "If two AIs work in the same place without rules, they can mess up each other's work.",
+          "analogy": "Two kids painting the same picture at once without talking, painting over each other's parts.",
+          "demo_idea": "Two robots build in the same sandbox; without a 'your zone / my zone' rule they knock each other's towers down."
+        },
+        {
+          "name": "Tokens and next-word prediction",
+          "category": "ai-basics",
+          "kid_explanation": "AI reads text as word-pieces called tokens and writes by guessing the most likely next piece, one at a time.",
+          "analogy": "A pachinko board where balls fall into word slots to choose the next word.",
+          "demo_idea": "Drop balls into a peg board with word bins; the most filled bin becomes the next word of the sentence."
+        },
+        {
+          "name": "Context window",
+          "category": "ai-basics",
+          "kid_explanation": "An AI can only hold so much information at once; when it's full, older stuff falls out.",
+          "analogy": "A backpack with limited space: stuff more in and something falls out the top.",
+          "demo_idea": "Drop blocks into a see-through tube; when it overflows, the oldest blocks spill out the bottom."
+        },
+        {
+          "name": "Orchestrator and worker models",
+          "category": "agents",
+          "kid_explanation": "A smart, pricey AI can plan and give clear instructions to cheaper, faster AIs that do the steps.",
+          "analogy": "A head chef calling out orders to a line of kitchen helpers.",
+          "demo_idea": "One big boss robot hands instruction cards to small worker bots on a factory floor; better cards make faster, correct work."
+        },
+        {
+          "name": "Safety stops",
+          "category": "safety-ethics",
+          "kid_explanation": "Some AIs pause when a task looks like it could be risky for security, which can be annoying but keeps things safe.",
+          "analogy": "A lift that stops automatically if something blocks the door.",
+          "demo_idea": "A conveyor with a safety sensor that halts when a 'danger' object appears; the player decides whether it's safe to continue."
+        }
+      ],
+      "key_takeaways": [
+        "AI is priced by tokens, and output costs more than input.",
+        "The pricier model often gave better creative results, but a cheap model won a coding task.",
+        "Tell agents not to overwrite each other's files when they share space.",
+        "A smart orchestrator directing cheap workers can be an efficient team."
+      ]
+    },
+    {
+      "id": "ff7om2bBLKM",
+      "title": "Grok Bot Manages My Inbox (and has its own)",
+      "concepts": [
+        {
+          "name": "Sorting rules (routing)",
+          "category": "automation",
+          "kid_explanation": "You tell the AI your rules for sorting things, like which emails are urgent or just newsletters, and it sorts them for you.",
+          "analogy": "A post office sorting machine dropping letters into coloured bins.",
+          "demo_idea": "Build a sorting chute with gates; letters of different colours slide into the correct bins based on rules the player sets."
+        },
+        {
+          "name": "Webhooks (event triggers)",
+          "category": "automation",
+          "kid_explanation": "A webhook is an automatic message one app sends another when something happens, like a new email arriving, which wakes up the AI.",
+          "analogy": "A doorbell: when someone presses it, a bell rings in another room.",
+          "demo_idea": "A domino chain from a mailbox: dropping a letter in knocks the dominoes and wakes a sleeping robot."
+        },
+        {
+          "name": "Time triggers vs event triggers",
+          "category": "automation",
+          "kid_explanation": "Some automations run at set times, others run the moment something happens.",
+          "analogy": "An alarm clock (time) versus a motion-sensor light (event).",
+          "demo_idea": "Two lamps: one turns on every 10 seconds, the other only when a ball rolls past its sensor."
+        },
+        {
+          "name": "Keep secret links private",
+          "category": "safety-ethics",
+          "kid_explanation": "If someone gets your bot's secret address and key, they could boss it around, so treat them like passwords.",
+          "analogy": "A secret door knock; if a stranger learns it, they can get in.",
+          "demo_idea": "A clubhouse door that only opens to the right knock pattern; a sneaky bot that overhears it can enter."
+        },
+        {
+          "name": "Filters",
+          "category": "automation",
+          "kid_explanation": "A filter makes sure only the right messages reach the right robot, so helpers don't answer each other's mail.",
+          "analogy": "A sieve that only lets certain sized balls through.",
+          "demo_idea": "Pour mixed balls onto sieves feeding different robots; each robot only receives its size."
+        },
+        {
+          "name": "Agents with their own inbox",
+          "category": "agents",
+          "kid_explanation": "AI helpers can have their own email address so other apps or AIs can send them jobs.",
+          "analogy": "Each robot has its own named mailbox on the street.",
+          "demo_idea": "Post letters to different robot mailboxes; each robot reads its own mail and does the task inside."
+        }
+      ],
+      "key_takeaways": [
+        "Clear sorting rules let AI keep an inbox organised automatically.",
+        "Webhooks wake agents up the moment an event happens.",
+        "Filters route the right messages to the right agent.",
+        "Webhook URLs and keys must be kept private like passwords."
+      ]
+    },
+    {
+      "id": "o3IEkKXXXvo",
+      "title": "GPT-6 Astra Finally Solves AI Video Editing (full guide)",
+      "concepts": [
+        {
+          "name": "Spec, verifier, environment",
+          "category": "prompting",
+          "kid_explanation": "Instead of just typing a request, plan what you want (spec), decide how to check it's right (verifier), and set up a workspace with your rules (environment).",
+          "analogy": "Building a model kit: the instruction sheet, a checklist to test it, and a well-stocked workbench.",
+          "demo_idea": "Three stations: draw the plan, build the thing, run a test rig; skipping a station makes the build fail more often."
+        },
+        {
+          "name": "Pipeline of steps",
+          "category": "automation",
+          "kid_explanation": "Big jobs work best as a series of steps in order, like transcribe, cut, plan scenes, build and check.",
+          "analogy": "A factory conveyor with stations that each do one job.",
+          "demo_idea": "Arrange machine stations in the correct order on a conveyor; wrong order jams the line."
+        },
+        {
+          "name": "Transcription with timestamps",
+          "category": "tools-skills",
+          "kid_explanation": "AI can turn speech into text and note the exact moment each word is said, so subtitles and effects line up.",
+          "analogy": "A music box strip with holes marking exactly when each note plays.",
+          "demo_idea": "Speak into a mic and watch words drop onto a timeline track at the moment they are spoken."
+        },
+        {
+          "name": "Turn good results into skills",
+          "category": "tools-skills",
+          "kid_explanation": "When the AI gets something just right, save the method as a skill so next time a short request is enough.",
+          "analogy": "Writing down a perfect recipe after a great bake so you can repeat it.",
+          "demo_idea": "Record a successful move sequence into a cartridge; replay it with one button on a new level."
+        },
+        {
+          "name": "Feedback and iteration",
+          "category": "prompting",
+          "kid_explanation": "Look at the first version, say what to change, and the AI makes a better version.",
+          "analogy": "A sculptor chipping a bit more off each round until it looks right.",
+          "demo_idea": "Adjust a catapult after each shot using feedback markers until you hit the target."
+        },
+        {
+          "name": "Agent instruction file (agents.md)",
+          "category": "memory-knowledge",
+          "kid_explanation": "A special notes file the AI reads before every job, holding your rules and preferences.",
+          "analogy": "A rules poster on the classroom wall everyone reads when they walk in.",
+          "demo_idea": "Place a rules sign at the robot's workshop door; changing the sign changes how every robot works inside."
+        },
+        {
+          "name": "Goal mode (keep going until done)",
+          "category": "agents",
+          "kid_explanation": "You can give an AI a goal and it keeps working, checking and fixing until it reaches it.",
+          "analogy": "A homing rocket that keeps adjusting until it reaches the target.",
+          "demo_idea": "Set a flag; a robot tries, checks distance, corrects, and loops until it touches the flag."
+        }
+      ],
+      "key_takeaways": [
+        "Break big creative jobs into clear steps: transcribe, cut, plan, build, verify.",
+        "Detailed first prompts plus feedback rounds give polished results.",
+        "Save winning approaches as skills so future requests are shorter.",
+        "Keep API keys in a secret file and rules in an agents file."
+      ]
+    },
+    {
+      "id": "oWCcN6hSFjA",
+      "title": "This ONE Codex Skill Replaces Your Higgsfield Subscription",
+      "concepts": [
+        {
+          "name": "Pay-per-use vs subscription",
+          "category": "business-money",
+          "kid_explanation": "You can pay a fixed amount every month, or only pay each time you use something; which is cheaper depends on how much you use it.",
+          "analogy": "A monthly swimming pass versus paying at the door each visit.",
+          "demo_idea": "Choose a pass or pay-per-visit, then play a month of visits; a chart shows the break-even point where the pass becomes cheaper."
+        },
+        {
+          "name": "Connecting tools with an API",
+          "category": "tools-skills",
+          "kid_explanation": "An API lets your AI plug into other services, like a video maker, to do things it can't do by itself.",
+          "analogy": "Adding a new attachment to a robot arm, like a drill or a paint sprayer.",
+          "demo_idea": "Snap tool attachments onto a robot via a socket; each one unlocks a new ability like painting or filming."
+        },
+        {
+          "name": "Polling",
+          "category": "automation",
+          "kid_explanation": "Polling means checking again and again if a job is done, waiting a bit between each check.",
+          "analogy": "Checking the oven every few minutes to see if the cookies are ready.",
+          "demo_idea": "A robot repeatedly peeks into an oven on a timer; the player sets how often it checks and sees wasted checks vs slow pickup."
+        },
+        {
+          "name": "Try the same prompt on many models",
+          "category": "ai-models",
+          "kid_explanation": "Different AI image and video makers give different results and prices, so testing the same request on several helps you pick.",
+          "analogy": "Asking three artists to draw the same thing and comparing.",
+          "demo_idea": "Send one request card to three machines and compare the outputs and price tags side by side."
+        },
+        {
+          "name": "Protecting API keys",
+          "category": "safety-ethics",
+          "kid_explanation": "Store secret keys in a private file, not in the chat, because anyone with the key can spend your money.",
+          "analogy": "Keeping your house key in a lockbox, not taped to the front door.",
+          "demo_idea": "Hide a key in a safe versus leaving it on a table where a sneaky bot can take it."
+        },
+        {
+          "name": "Batch generation with workers",
+          "category": "automation",
+          "kid_explanation": "Once you know what you want, you can send many helper jobs at once and wake up to everything finished.",
+          "analogy": "A row of printers all printing different posters overnight.",
+          "demo_idea": "Load many job cards into worker robots and fast-forward the night to see a pile of finished items."
+        }
+      ],
+      "key_takeaways": [
+        "APIs let AI assistants use outside tools like video generators.",
+        "Pay-per-use suits occasional use; subscriptions suit heavy use; find the break-even.",
+        "Compare models on the same prompt for quality and cost.",
+        "Keep API keys in a private .env file."
+      ]
+    },
+    {
+      "id": "ymgH8jS6Wb8",
+      "title": "I Tested Jev on 12 Real Use Cases. My Honest Thoughts.",
+      "concepts": [
+        {
+          "name": "Decision models vs chat models",
+          "category": "ai-models",
+          "kid_explanation": "Some AIs don't write sentences at all; they just make quick decisions like yes/no, pick a category, or give a score.",
+          "analogy": "A sorting hat that only says a house name versus a storyteller who writes a whole book.",
+          "demo_idea": "Items roll past a sorting gate that instantly flips left, right or middle, compared to a slow robot writing a note about each item."
+        },
+        {
+          "name": "Classification (yes/no, choice, score)",
+          "category": "ai-basics",
+          "kid_explanation": "Classifying means putting things into groups, answering yes or no, or rating them on a scale.",
+          "analogy": "A coin sorter that drops coins into slots by size.",
+          "demo_idea": "Build a sorter with three modes: a yes/no trapdoor, a multi-bin chute, and a height-meter scale."
+        },
+        {
+          "name": "Confidence scores",
+          "category": "ai-basics",
+          "kid_explanation": "The AI tells you how sure it is about its answer, like saying 'I'm 99% sure'.",
+          "analogy": "A thermometer-style meter that fills up the more certain the robot is.",
+          "demo_idea": "A robot guesses what's in a mystery box; a confidence bar rises as it gets more clues, and it only acts when the bar passes a line."
+        },
+        {
+          "name": "Speed and cost at scale",
+          "category": "business-money",
+          "kid_explanation": "When you have thousands of things to sort, a fast cheap AI saves lots of time and money compared to a big fancy one.",
+          "analogy": "Sorting a mountain of mail with one careful letter-reader vs a fast machine.",
+          "demo_idea": "Race sorting 1,000 balls with a slow careful robot and a fast sorting gate; compare timer and coin meter."
+        },
+        {
+          "name": "Model routing (right tool for the job)",
+          "category": "ai-models",
+          "kid_explanation": "Use the fast sorter to pick out the important items, then send only those to a smarter AI for deeper work.",
+          "analogy": "A sieve that catches the gold nuggets so the jeweller only polishes those.",
+          "demo_idea": "Pour sand and nuggets through a fast sieve, then hand only nuggets to a slow polishing robot."
+        },
+        {
+          "name": "Small context window limits",
+          "category": "ai-basics",
+          "kid_explanation": "Some AIs can only read a small amount at once, so you have to feed them smaller chunks.",
+          "analogy": "A small mouth that can only eat bite-sized pieces.",
+          "demo_idea": "Try to fit a big block through a small hole, then cut it into pieces that fit."
+        },
+        {
+          "name": "Test before you trust (evals)",
+          "category": "safety-ethics",
+          "kid_explanation": "Before relying on an AI, test it on examples where you know the right answer and compare it with other AIs.",
+          "analogy": "A practice quiz with an answer key.",
+          "demo_idea": "Run three sorting robots on 100 labelled balls and see which gets the most right for the lowest cost."
+        }
+      ],
+      "key_takeaways": [
+        "Decision-only models classify things super fast and cheap but can't write or explain.",
+        "Use them for sorting big piles of data, then pass the important bits to a smarter model.",
+        "Asking clever yes/no, choice and score questions can reveal patterns in data.",
+        "Always test accuracy with a known answer set first."
+      ]
+    },
+    {
+      "id": "yysILVsfLFM",
+      "title": "I Turned GPT-6 Astra Into the Ultimate AI Second Brain",
+      "concepts": [
+        {
+          "name": "Second brain",
+          "category": "memory-knowledge",
+          "kid_explanation": "A second brain is an organised store of everything you know, so an AI can look things up for you instead of you remembering it all.",
+          "analogy": "A giant library with labelled shelves that a robot librarian can search instantly.",
+          "demo_idea": "Place knowledge books on labelled shelves; ask the librarian robot questions and watch it fetch the right book fast when shelves are organised."
+        },
+        {
+          "name": "The four Cs: context, connections, capabilities, cadence",
+          "category": "memory-knowledge",
+          "kid_explanation": "Give the AI background facts (context), plug in your tools (connections), teach it skills (capabilities), and set it to run on a rhythm (cadence).",
+          "analogy": "Building a robot pet: give it a name tag (context), plug in cables (connections), add tricks (capabilities), and set its daily routine (cadence).",
+          "demo_idea": "Four sockets on a robot; fill each one and watch it go from confused to fully helpful."
+        },
+        {
+          "name": "Knowledge graph (connected notes)",
+          "category": "memory-knowledge",
+          "kid_explanation": "Linking your notes to each other shows how ideas are related, so the AI understands the bigger picture.",
+          "analogy": "A web of balls connected by strings, like a 3D brain map.",
+          "demo_idea": "Drag strings between floating idea-balls; pulling one ball tugs its linked ideas along."
+        },
+        {
+          "name": "Routing map in the instruction file",
+          "category": "memory-knowledge",
+          "kid_explanation": "A 'where things live' guide tells the AI which folder to look in for each kind of question.",
+          "analogy": "A signpost at a crossroads pointing to different towns.",
+          "demo_idea": "A robot at a junction reads signposts to pick the right path to each answer house; missing signs make it wander."
+        },
+        {
+          "name": "Interview to fill the brain (grill me)",
+          "category": "prompting",
+          "kid_explanation": "Letting the AI ask you lots of questions is an easy way to get what's in your head into the system.",
+          "analogy": "A reporter with a microphone asking question after question and filing notes.",
+          "demo_idea": "Answer robot questions; each answer drops a new book onto the library shelves."
+        },
+        {
+          "name": "Audit and level-up loop",
+          "category": "automation",
+          "kid_explanation": "Check how good your system is, get tips to improve, build them, then check again.",
+          "analogy": "A report card each term with goals for next term.",
+          "demo_idea": "A score meter checks your robot's setup; follow suggestions to raise the score over rounds."
+        },
+        {
+          "name": "Own your files (no lock-in)",
+          "category": "memory-knowledge",
+          "kid_explanation": "If your knowledge is saved as your own files and folders, any AI tool can use it, so you can switch tools anytime.",
+          "analogy": "A backpack you carry between different schools.",
+          "demo_idea": "Carry a knowledge backpack between different robot workshops; each robot can read it."
+        },
+        {
+          "name": "Pick the right-size model",
+          "category": "ai-models",
+          "kid_explanation": "You don't need the most powerful AI for easy tasks; a smaller one saves your usage limits.",
+          "analogy": "Using a bicycle for a trip to the shop instead of a rocket.",
+          "demo_idea": "Choose vehicles for different deliveries; the rocket burns all fuel on a short trip while the bike does it fine."
+        }
+      ],
+      "key_takeaways": [
+        "A second brain stores your knowledge so AI can answer with real context.",
+        "Build context, connections, capabilities and cadence in that order.",
+        "Linking notes and giving the AI a routing map helps it find things.",
+        "Keep knowledge in your own files to avoid tool lock-in.",
+        "Match model power to task difficulty."
+      ]
+    }
+  ]
+}

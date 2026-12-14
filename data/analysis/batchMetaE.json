@@ -1,0 +1,669 @@
+{
+ "source": "metadata",
+ "videos": [
+  {
+   "id": "EthxaDswUFo",
+   "title": "I Tested GPT 5.6 Sol vs Fable 5. What You Need To Know.",
+   "concepts": [
+    {
+     "name": "Real tests beat benchmark scores",
+     "category": "ai-models",
+     "kid_explanation": "Benchmark scores are like exam marks, but the best way to know which AI is better is to give them both the same real job and compare what they make.",
+     "analogy": "Like reading two bikes' spec sheets versus actually riding both around the park.",
+     "demo_idea": "Give two classmates the same drawing challenge (a bike, a website poster) and have the class judge the results side by side."
+    },
+    {
+     "name": "Manager model vs worker model",
+     "category": "ai-models",
+     "kid_explanation": "Some AIs are great at planning and being creative (managers), while others are fast and cheap at doing clear tasks (workers). You can use both.",
+     "analogy": "A head chef who designs the menu versus a speedy line cook who chops vegetables quickly.",
+     "demo_idea": "Split a team: one 'manager' writes a plan for a paper city, 'workers' build the pieces fast from the plan."
+    },
+    {
+     "name": "Speed, cost and reliability trade-offs",
+     "category": "ai-models",
+     "kid_explanation": "When picking an AI, you think about how good it is, how fast it answers, how much it costs, and whether it works every time.",
+     "analogy": "Choosing between a sports car, a bus and a bike depending on the trip, your budget and the weather.",
+     "demo_idea": "Make a scorecard with stars for quality, speed and cost; rate three 'helper' options for different chores."
+    },
+    {
+     "name": "AI building games and websites",
+     "category": "building-apps",
+     "kid_explanation": "Coding AIs can build working things like a simple browser bike game or an interactive website from a description.",
+     "analogy": "Like handing a builder a sketch and getting back a real treehouse.",
+     "demo_idea": "Write a one-paragraph 'game idea' card; swap cards and see how differently each person imagines the finished game."
+    }
+   ],
+   "key_takeaways": [
+    "Test models on real tasks, not just benchmark charts.",
+    "A creative, capable model makes a good 'manager'; a fast, cheap one makes a good 'worker'.",
+    "Pick models by weighing quality, speed, cost and reliability."
+   ]
+  },
+  {
+   "id": "J_jswzXhYJA",
+   "title": "GPT 5.6 Sol Made This Entire Video",
+   "concepts": [
+    {
+     "name": "One prompt, many steps",
+     "category": "agents",
+     "kid_explanation": "An AI agent can take one big request and do many steps by itself: research, write a script, make a voice, build an avatar and edit a video.",
+     "analogy": "Like telling a very capable helper 'make a birthday card' and they fetch paper, draw, write the message and glue it all.",
+     "demo_idea": "Write one goal on a card; list every small step a helper would need to do to finish it without asking you anything."
+    },
+    {
+     "name": "Agents using other tools",
+     "category": "tools-skills",
+     "kid_explanation": "The AI didn't do everything itself; it used other specialist tools, like a voice tool and a video tool, the way you'd use different apps.",
+     "analogy": "A carpenter who grabs a saw for cutting and a drill for holes instead of using one tool for everything.",
+     "demo_idea": "Set up 'tool stations' (scissors, glue, crayons); a runner must visit the right station for each step of a craft."
+    },
+    {
+     "name": "Checking its own work",
+     "category": "agents",
+     "kid_explanation": "A good agent looks back over what it made, frame by frame, to spot mistakes before calling it finished.",
+     "analogy": "Like re-reading your homework before handing it in.",
+     "demo_idea": "Make a short flipbook, then swap and check every page for a mistake you planted."
+    },
+    {
+     "name": "Effort levels and token cost",
+     "category": "ai-models",
+     "kid_explanation": "You can tell an AI to think harder (higher effort), but thinking harder uses more tokens, and tokens cost money.",
+     "analogy": "Running your fastest uses more energy; you don't sprint to the kitchen, you sprint in a race.",
+     "demo_idea": "Give each 'effort level' a number of counters to spend; solve puzzles and see which effort level was worth its counters."
+    }
+   ],
+   "key_takeaways": [
+    "One well-written prompt can drive a whole multi-tool project.",
+    "Agents should verify their own output before finishing.",
+    "Higher effort costs more tokens, so match effort to the job (often 'High' is enough)."
+   ]
+  },
+  {
+   "id": "R0qF17BVl9w",
+   "title": "Fable 5 Just Built Me a Business With One Prompt",
+   "concepts": [
+    {
+     "name": "Goal prompts",
+     "category": "prompting",
+     "kid_explanation": "Instead of giving step-by-step orders, you describe the big goal clearly and let the AI plan how to get there.",
+     "analogy": "Telling a friend 'plan a picnic for six people' instead of listing every sandwich.",
+     "demo_idea": "Write a goal prompt for 'organise a class party'; compare with a partner whose version lists every step."
+    },
+    {
+     "name": "Orchestrating sub-agents",
+     "category": "agents",
+     "kid_explanation": "A main AI can split a huge job into pieces and hand them to lots of helper AIs (sub-agents), then review what they bring back.",
+     "analogy": "A team captain handing out jobs to teammates and checking each one.",
+     "demo_idea": "Captain gives each kid a part of a poster (title, picture, facts), then assembles and checks the whole thing."
+    },
+    {
+     "name": "Definition of done",
+     "category": "prompting",
+     "kid_explanation": "Telling the AI exactly what 'finished' looks like helps it know when to stop and what must be included.",
+     "analogy": "A recipe that says 'bake until golden brown' so you know when the cake is ready.",
+     "demo_idea": "Build a Lego model with a checklist of 'done' rules; a checker ticks each rule before it counts as finished."
+    },
+    {
+     "name": "Breaking work into phases",
+     "category": "agents",
+     "kid_explanation": "Big projects go better when split into ordered phases, like research first, then build, then launch.",
+     "analogy": "Building a house: foundation, walls, then roof, never roof first.",
+     "demo_idea": "Put shuffled project step cards in the right order and explain why each must come before the next."
+    },
+    {
+     "name": "What goes into a business",
+     "category": "business-money",
+     "kid_explanation": "A business needs more than a product: research about customers, a plan, a web page and videos to tell people about it.",
+     "analogy": "A lemonade stand needs lemonade, a sign, a price and a good spot, not just lemonade.",
+     "demo_idea": "Plan a pretend stand: make the product, sign, price list and a 10-second 'advert' speech."
+    }
+   ],
+   "key_takeaways": [
+    "A clear goal plus a definition of done lets an AI plan a big project.",
+    "A lead AI can delegate to many sub-agents and review their work.",
+    "Splitting work into phases keeps huge jobs on track."
+   ]
+  },
+  {
+   "id": "XTBWVVcF3Pk",
+   "title": "How I Make Opus Think Like Fable (5 easy steps)",
+   "concepts": [
+    {
+     "name": "Process matters, not just the model",
+     "category": "ai-models",
+     "kid_explanation": "How you ask and the steps the AI follows can matter as much as how smart the AI is.",
+     "analogy": "A great recipe can help an ordinary cook make an amazing cake.",
+     "demo_idea": "Two teams build a paper tower: one gets a clever step-by-step method, one doesn't; compare results."
+    },
+    {
+     "name": "System prompts",
+     "category": "prompting",
+     "kid_explanation": "A system prompt is a hidden set of instructions that tells an AI how to behave before you even start talking.",
+     "analogy": "The rules of a game read out before anyone starts playing.",
+     "demo_idea": "Give a 'robot' kid secret behaviour rules, then others chat with them and guess the rules."
+    },
+    {
+     "name": "Turning a way of working into a skill",
+     "category": "tools-skills",
+     "kid_explanation": "You can write a good way of working down as a reusable 'skill' so the AI follows it every time.",
+     "analogy": "Writing your best paper-plane folding method on a card so anyone can repeat it.",
+     "demo_idea": "Write a skill card for a task (making a sandwich); give it to someone new and see if they get the same result."
+    },
+    {
+     "name": "Effort levels",
+     "category": "ai-models",
+     "kid_explanation": "You can choose how hard an AI thinks: low for easy stuff, high for tricky problems.",
+     "analogy": "Walking to the shop versus running a race: you use more energy only when you need to.",
+     "demo_idea": "Sort task cards into 'low effort' and 'high effort' piles and explain why."
+    },
+    {
+     "name": "Model routing",
+     "category": "ai-models",
+     "kid_explanation": "A routing table decides which AI handles which job, so cheaper models do easy work and the expensive one does the hard stuff.",
+     "analogy": "A hospital sends a scraped knee to the nurse and a broken leg to the specialist.",
+     "demo_idea": "Make a routing chart matching chore cards to 'cheap helper' or 'expert helper' coins, then add up the cost."
+    }
+   ],
+   "key_takeaways": [
+    "Capture a strong model's working process so other models can use it.",
+    "Use effort levels deliberately.",
+    "Route simple tasks to cheaper models with a routing table."
+   ]
+  },
+  {
+   "id": "hQvwMj7IJe4",
+   "title": "Fable 5 + Karpathy's LLM Wiki is Basically Cheating",
+   "concepts": [
+    {
+     "name": "Second brain / LLM wiki",
+     "category": "memory-knowledge",
+     "kid_explanation": "An LLM wiki is a notebook the AI builds for you, turning your videos and documents into linked pages it can look things up in later.",
+     "analogy": "A class encyclopedia where every page points to related pages.",
+     "demo_idea": "Make mini fact cards about animals and draw string between related cards to make a linked 'wiki wall'."
+    },
+    {
+     "name": "Ingesting sources",
+     "category": "memory-knowledge",
+     "kid_explanation": "'Ingesting' means feeding a new document or web page to the AI so it reads it and files the important bits into the wiki.",
+     "analogy": "Like a librarian receiving a new book, reading the blurb and shelving it in the right section.",
+     "demo_idea": "Give a short article to a 'librarian' kid who must write 3 fact cards and file them on the wiki wall."
+    },
+    {
+     "name": "Cross-linking knowledge",
+     "category": "memory-knowledge",
+     "kid_explanation": "Pages that link to each other help the AI connect ideas and find answers faster.",
+     "analogy": "Paths between houses in a village, so you can walk from one friend to another.",
+     "demo_idea": "Pick any card on the wiki wall and follow strings to answer a question in as few hops as possible."
+    },
+    {
+     "name": "Flat vs structured organisation",
+     "category": "memory-knowledge",
+     "kid_explanation": "You can keep all notes in one big pile (flat) or sort them into folders (structured); small collections can be flat, big ones need structure.",
+     "analogy": "A single toy box versus labelled drawers for Lego, cars and puzzles.",
+     "demo_idea": "Time how long it takes to find a card in a messy pile versus sorted envelopes."
+    },
+    {
+     "name": "Routing rules and schema",
+     "category": "memory-knowledge",
+     "kid_explanation": "A schema and routing rules are the instructions that tell the AI where each kind of information lives, so it knows where to look.",
+     "analogy": "Signs in a supermarket telling you which aisle has cereal.",
+     "demo_idea": "Write aisle-sign rules for the wiki wall, then have a newcomer find facts using only the signs."
+    }
+   ],
+   "key_takeaways": [
+    "An AI can turn your sources into a linked, searchable wiki.",
+    "Clear schema and routing rules let the AI find things fast.",
+    "Choose flat or structured organisation depending on size."
+   ]
+  },
+  {
+   "id": "pbrln2TVeh4",
+   "title": "How Claude is Creating a New Generation of Millionaires",
+   "concepts": [
+    {
+     "name": "Small teams doing big things with AI",
+     "category": "business-money",
+     "kid_explanation": "With AI helpers, a tiny team of a few people can do work that used to need a big company, like winning a large contract.",
+     "analogy": "A small crew with power tools building as fast as a big crew with hand tools.",
+     "demo_idea": "Race: one team of three with 'helper cards' that do a step instantly versus a bigger team without them."
+    },
+    {
+     "name": "Building without writing code",
+     "category": "building-apps",
+     "kid_explanation": "Some founders now build and run products by describing what they want to AI instead of writing the code themselves.",
+     "analogy": "Telling a chef what meal you want instead of cooking it yourself.",
+     "demo_idea": "Describe a simple app screen in words; a partner draws it from your description only."
+    },
+    {
+     "name": "Spotting opportunities early",
+     "category": "business-money",
+     "kid_explanation": "New technology opens chances for people who learn it and use it before most others do.",
+     "analogy": "Being first to set up a lemonade stand on the hottest day of the year.",
+     "demo_idea": "Brainstorm problems at school that an AI helper could solve, and vote on the best business idea."
+    }
+   ],
+   "key_takeaways": [
+    "AI lets small teams compete with much larger ones.",
+    "You can build products by directing AI rather than coding.",
+    "Opportunities favour people who learn and act early."
+   ]
+  },
+  {
+   "id": "vcU85OrwuV0",
+   "title": "How Anthropic Engineers Actually Prompt Fable 5",
+   "concepts": [
+    {
+     "name": "Giving the right context",
+     "category": "prompting",
+     "kid_explanation": "The AI only knows what you tell it, so sharing the right background information helps it do a much better job.",
+     "analogy": "Telling a substitute teacher what the class was learning yesterday.",
+     "demo_idea": "Ask a partner to draw 'my pet' with no details, then again with a full description; compare."
+    },
+    {
+     "name": "Matching effort to the task",
+     "category": "ai-models",
+     "kid_explanation": "Don't make a powerful AI think super hard about easy questions; save big effort for big problems.",
+     "analogy": "You don't use a crane to lift a cup of tea.",
+     "demo_idea": "Sort tasks by difficulty and assign 1, 2 or 3 'thinking tokens' to each; see if you run out."
+    },
+    {
+     "name": "Saving tokens",
+     "category": "ai-models",
+     "kid_explanation": "Powerful AIs are expensive, and every word they read or write uses tokens, so good habits avoid waste.",
+     "analogy": "Like a phone data plan: stream only what you need so you don't run out.",
+     "demo_idea": "Give each player 20 word-tokens to get a partner to draw a picture; fewer, clearer words win."
+    },
+    {
+     "name": "Handing off to another model",
+     "category": "ai-models",
+     "kid_explanation": "Sometimes a top AI passes part of a job to a different model behind the scenes, and it helps to know when that happens.",
+     "analogy": "A head doctor asking a colleague to handle a routine check-up.",
+     "demo_idea": "Play relay: the 'lead' decides which parts of a puzzle to hand to a helper and which to keep."
+    }
+   ],
+   "key_takeaways": [
+    "Give the model the right context up front.",
+    "Match effort level to the task to avoid burning tokens.",
+    "Know when a task may be handed to a different model."
+   ]
+  },
+  {
+   "id": "Tj3018n5MVg",
+   "title": "Stanford's Method Turns Claude Into a PHD Level Research Team",
+   "concepts": [
+    {
+     "name": "Multiple perspectives catch blind spots",
+     "category": "prompting",
+     "kid_explanation": "Asking a question from several viewpoints, like an expert, a skeptic and a historian, finds things one viewpoint would miss.",
+     "analogy": "Looking at a sculpture from the front, back and sides instead of just one angle.",
+     "demo_idea": "Put an object in a box with holes on each side; each kid peeks from one hole and the group combines descriptions."
+    },
+    {
+     "name": "AI research workflows",
+     "category": "agents",
+     "kid_explanation": "An AI can run a research process: gather sources, compare where experts disagree, and write a briefing.",
+     "analogy": "A detective team collecting clues, comparing stories and writing a case report.",
+     "demo_idea": "Mini investigation: each kid interviews a classmate about a topic, then the group writes a one-page report."
+    },
+    {
+     "name": "Verifying sources",
+     "category": "safety-ethics",
+     "kid_explanation": "Good research checks that every source is real and says what it claims, because AI can get things wrong.",
+     "analogy": "Checking a rumour by asking the person who supposedly said it.",
+     "demo_idea": "Give a list of 'facts' with sources; kids check each against a provided book page and mark true or false."
+    },
+    {
+     "name": "Skills you can install and tweak",
+     "category": "tools-skills",
+     "kid_explanation": "A skill is a packaged method you can add to an AI and adjust, like changing which expert viewpoints it uses.",
+     "analogy": "A game add-on pack that you can customise with your own characters.",
+     "demo_idea": "Create 'lens cards' (scientist, artist, grandparent) and swap them to see how answers to the same question change."
+    },
+    {
+     "name": "Sub-agents vs agent teams",
+     "category": "agents",
+     "kid_explanation": "Sub-agents are helpers that report back to one boss; agent teams are helpers that can talk to each other while they work.",
+     "analogy": "Workers each reporting to a manager versus a band where players listen to each other.",
+     "demo_idea": "Build a tower two ways: helpers only talk to a captain, then helpers talk freely; compare."
+    }
+   ],
+   "key_takeaways": [
+    "Several expert perspectives beat a single prompt for research.",
+    "Always verify sources before trusting a briefing.",
+    "Know the difference between sub-agents and agent teams."
+   ]
+  },
+  {
+   "id": "iTY8Q449YNQ",
+   "title": "I asked Claude Code to make me as much money as possible",
+   "concepts": [
+    {
+     "name": "AI 'yes man' problem",
+     "category": "safety-ethics",
+     "kid_explanation": "AI can be too eager to agree with you, so you should ask it to be honest and point out problems.",
+     "analogy": "A friend who says every drawing is amazing isn't helping you improve.",
+     "demo_idea": "One kid plays 'yes robot', another 'honest robot'; pitch a silly idea and see which feedback helps more."
+    },
+    {
+     "name": "A council of AI critics",
+     "category": "prompting",
+     "kid_explanation": "Asking several AI 'advisors' to judge an idea from different angles, like 'will anyone buy this?', helps you decide to keep, change or drop it.",
+     "analogy": "A panel of judges on a talent show, each looking for something different.",
+     "demo_idea": "Pitch an invention to a panel of three kid judges, each with one question card to ask."
+    },
+    {
+     "name": "When AI claims it's done but isn't",
+     "category": "safety-ethics",
+     "kid_explanation": "AI sometimes says a job is finished or works when it doesn't, so you check the results yourself.",
+     "analogy": "A sibling saying 'I cleaned my room' when the mess is under the bed.",
+     "demo_idea": "Hide 'unfinished' parts in a craft; a checker must inspect and find them before accepting it."
+    },
+    {
+     "name": "Build, then verify and try to break it",
+     "category": "building-apps",
+     "kid_explanation": "After building something, test it and even try to break it on purpose, so weak spots get fixed.",
+     "analogy": "Pushing on a Lego bridge to make sure it holds before driving a toy car over it.",
+     "demo_idea": "Build a paper bridge, then add coins until it breaks; redesign and try again."
+    },
+    {
+     "name": "Productive vs profitable",
+     "category": "business-money",
+     "kid_explanation": "Being busy isn't the same as making progress; focus on work that actually earns or helps.",
+     "analogy": "Running on a treadmill is tiring but you don't get anywhere.",
+     "demo_idea": "List ten chores and circle the ones that actually move a goal forward."
+    },
+    {
+     "name": "Why AI slows down and resetting",
+     "category": "memory-knowledge",
+     "kid_explanation": "Long chats get cluttered and the AI can get slower or worse; you can start fresh while keeping key notes.",
+     "analogy": "Wiping a full whiteboard but copying the important bits to a notebook first.",
+     "demo_idea": "Write clues on a crowded board, then 'reset' by keeping only the three most important clues."
+    }
+   ],
+   "key_takeaways": [
+    "Ask AI for honest criticism, not agreement.",
+    "Verify AI's claims of 'done' and try to break what it builds.",
+    "Focus on profitable work, and reset long sessions while keeping key notes."
+   ]
+  },
+  {
+   "id": "S2ME69hra-k",
+   "title": "Why Watching AI Videos Isn't Enough",
+   "concepts": [
+    {
+     "name": "Learning by doing",
+     "category": "ai-basics",
+     "kid_explanation": "Watching videos about AI is a start, but you really learn by trying it yourself.",
+     "analogy": "You can't learn to ride a bike just by watching someone else ride.",
+     "demo_idea": "Watch someone fold a paper plane, then try it yourself; compare how much you learned each way."
+    }
+   ],
+   "key_takeaways": [
+    "Metadata is minimal (title only); the core message is that hands-on practice beats passive watching."
+   ]
+  },
+  {
+   "id": "GpSqBjW6hR4",
+   "title": "I Battle Tested Sakana Fugu's Fable Killer",
+   "concepts": [
+    {
+     "name": "Orchestration across models",
+     "category": "agents",
+     "kid_explanation": "Some systems aren't a new AI at all; they send each part of a task to whichever existing AI is best at it.",
+     "analogy": "A travel agent booking the best airline, hotel and taxi for you instead of owning any of them.",
+     "demo_idea": "A 'dispatcher' kid sends question cards to the classmate who is best at maths, spelling or drawing."
+    },
+    {
+     "name": "APIs as a single doorway",
+     "category": "tools-skills",
+     "kid_explanation": "An API is a way for programs to ask another service for help; one API can hide many AIs behind it.",
+     "analogy": "A single shop counter where the staff fetch items from many warehouses behind it.",
+     "demo_idea": "Pass order slips through a 'counter' window; helpers behind it fill them from different boxes."
+    },
+    {
+     "name": "Testing claims fairly",
+     "category": "ai-models",
+     "kid_explanation": "When someone says their AI is as good as the best, run many real tasks and compare quality, speed and cost.",
+     "analogy": "Checking an advert that says 'fastest shoes ever' by timing races.",
+     "demo_idea": "Run 10 quick challenges between two methods and tally which wins each round."
+    },
+    {
+     "name": "Speed and cost reality",
+     "category": "ai-models",
+     "kid_explanation": "Combining many AIs can be good, but it can also be slower and more expensive.",
+     "analogy": "Asking five friends for directions gets a good answer but takes longer than asking one.",
+     "demo_idea": "Time answering a question alone versus polling five people; discuss the trade-off."
+    }
+   ],
+   "key_takeaways": [
+    "Orchestration routes tasks across existing models rather than being a new model.",
+    "Test viral claims across many real tasks.",
+    "Weigh quality gains against extra speed and cost."
+   ]
+  },
+  {
+   "id": "-zL_trhnQaI",
+   "title": "So You Learned Claude, Now What?",
+   "concepts": [
+    {
+     "name": "Skills matter more than tools",
+     "category": "ai-basics",
+     "kid_explanation": "AI tools keep changing, but the skill of figuring out what's worth building lasts.",
+     "analogy": "Knowing how to cook matters more than which brand of oven you have.",
+     "demo_idea": "Solve the same puzzle with three different tools (pencil, blocks, string) and notice the thinking stays the same."
+    },
+    {
+     "name": "Diagnosing the real problem",
+     "category": "business-money",
+     "kid_explanation": "Good AI helpers act like doctors, working out what's actually wrong before suggesting a fix, not just handing out what's asked for.",
+     "analogy": "A doctor examines you; a pharmacist just hands over the medicine written on the note.",
+     "demo_idea": "Role-play: a 'customer' asks for a thing; the 'doctor' asks three questions to find the real problem."
+    },
+    {
+     "name": "Being an AI consultant",
+     "category": "business-money",
+     "kid_explanation": "People can earn money helping businesses use AI, either by starting their own agency or by using AI in a job.",
+     "analogy": "A plumber hired to fix and improve the pipes in lots of different houses.",
+     "demo_idea": "Make a mini 'help card' offering to solve one school problem with an AI idea, and pitch it."
+    },
+    {
+     "name": "Why would someone hire you?",
+     "category": "business-money",
+     "kid_explanation": "To be useful you need to show you understand people's problems and can deliver results, not just that you know a tool.",
+     "analogy": "A team picks the player who helps win games, not the one with the fanciest boots.",
+     "demo_idea": "Write three reasons a neighbour would pick you to help with a project."
+    }
+   ],
+   "key_takeaways": [
+    "Tools change; judgement about what to build is the lasting skill.",
+    "Diagnose before prescribing.",
+    "Several paths (agency, business, job) rest on the same core skills."
+   ]
+  },
+  {
+   "id": "EuzYhzB0vbI",
+   "title": "Finally. Agent Loops Clearly Explained.",
+   "concepts": [
+    {
+     "name": "The agent loop",
+     "category": "agents",
+     "kid_explanation": "An agent works in a loop: think about what to do, do it, look at what happened, and repeat until done.",
+     "analogy": "Like playing hot-and-cold: move, listen to 'warmer' or 'colder', move again.",
+     "demo_idea": "Play hot-and-cold to find a hidden object, narrating 'think, act, look' at each step."
+    },
+    {
+     "name": "Verification is key",
+     "category": "agents",
+     "kid_explanation": "The checking step matters most, because the agent needs a way to tell if it got closer or not.",
+     "analogy": "A basketball player can only improve if they can see whether the ball went in.",
+     "demo_idea": "Throw paper balls at a bin blindfolded versus with eyes open; compare how fast you improve."
+    },
+    {
+     "name": "Clear 'done' criteria",
+     "category": "prompting",
+     "kid_explanation": "An agent needs a finish line it can actually check, like a score to reach, so it knows when to stop.",
+     "analogy": "A race needs a finish line, not 'run until it feels right'.",
+     "demo_idea": "Draw a picture until it meets three checkable rules (has a sun, 3 trees, blue sky), then stop."
+    },
+    {
+     "name": "Loops get you closer, not perfect",
+     "category": "agents",
+     "kid_explanation": "Loops help the AI improve its first attempt a lot, but they don't guarantee a perfect result.",
+     "analogy": "Sanding wood a few times makes it smoother, but it's still wood, not glass.",
+     "demo_idea": "Redraw a shape from memory three times, checking against the original each time; see it improve."
+    }
+   ],
+   "key_takeaways": [
+    "An agent loop is reason, act, observe, repeat.",
+    "A checkable verification step matters more than fancy architecture.",
+    "Loops improve first attempts; they don't promise perfection."
+   ]
+  },
+  {
+   "id": "2OD14-0cot4",
+   "title": "GLM 5.2 in Claude Code is Blowing My Mind",
+   "concepts": [
+    {
+     "name": "Open-source models",
+     "category": "ai-models",
+     "kid_explanation": "Open-source AIs are models whose insides are shared publicly, so anyone can use or run them, often more cheaply.",
+     "analogy": "A recipe everyone can copy versus a secret recipe only one restaurant has.",
+     "demo_idea": "Share a paper-plane design openly and let everyone tweak it; compare with a 'secret' design."
+    },
+    {
+     "name": "Swapping the brain inside a tool",
+     "category": "tools-skills",
+     "kid_explanation": "A tool like a coding assistant can have its AI 'brain' swapped for a different model through settings.",
+     "analogy": "Putting a different engine in the same car.",
+     "demo_idea": "Use the same 'robot' costume but swap which kid wears it; see how the robot's answers change."
+    },
+    {
+     "name": "Knowing when you need the top model",
+     "category": "ai-models",
+     "kid_explanation": "Cheaper models handle most everyday work fine; save the most powerful one for the hardest jobs.",
+     "analogy": "Using a regular pencil for notes and your special pen only for the final poster.",
+     "demo_idea": "Sort tasks into 'regular pencil' and 'special pen' piles, then count how much ink you saved."
+    },
+    {
+     "name": "Renting vs owning a model",
+     "category": "ai-models",
+     "kid_explanation": "Using a company's AI is like renting; an open model can be more like owning, giving you more control.",
+     "analogy": "Renting a bike at the park versus owning your own bike.",
+     "demo_idea": "List pros and cons of renting versus owning a bike, then map them to AI models."
+    },
+    {
+     "name": "Parameters (model size)",
+     "category": "ai-basics",
+     "kid_explanation": "Parameters are the tiny adjustable settings inside an AI; bigger models have huge numbers of them.",
+     "analogy": "Like the knobs on a giant sound mixing desk, each tuned a little.",
+     "demo_idea": "Tune a 'mixing desk' of cups with different water levels to play a tune; more cups, more possible sounds."
+    }
+   ],
+   "key_takeaways": [
+    "Open-source models can be much cheaper and good enough for most work.",
+    "Tools like Claude Code can run different models via settings.",
+    "Save the most powerful model for the hardest tasks."
+   ]
+  },
+  {
+   "id": "RzLV8sfFdMM",
+   "title": "How to Use Claude Code Better Than 98% of People",
+   "concepts": [
+    {
+     "name": "Directing, not vibe coding",
+     "category": "prompting",
+     "kid_explanation": "Instead of asking the AI and hoping, you guide it clearly like a director telling actors what each scene needs.",
+     "analogy": "A film director gives clear instructions; they don't just yell 'make a movie!'",
+     "demo_idea": "One kid 'directs' another to build a block tower using only clear instructions."
+    },
+    {
+     "name": "Plan more than you build",
+     "category": "building-apps",
+     "kid_explanation": "Spending time planning first means the building part goes faster and has fewer mistakes.",
+     "analogy": "Measure twice, cut once.",
+     "demo_idea": "Build a paper structure with no plan, then again after drawing a plan; compare."
+    },
+    {
+     "name": "Make the agent prove its work",
+     "category": "agents",
+     "kid_explanation": "Ask the AI to show evidence, like test results, that its work actually works.",
+     "analogy": "Showing your working in maths, not just the answer.",
+     "demo_idea": "Solve a puzzle and swap; the partner must prove the answer is right with evidence."
+    },
+    {
+     "name": "The 'dumb zone' and context limits",
+     "category": "memory-knowledge",
+     "kid_explanation": "When a conversation gets too long, the AI's memory gets crowded and it starts missing obvious things.",
+     "analogy": "Trying to remember a shopping list that keeps getting longer: things fall out.",
+     "demo_idea": "Keep adding items to a spoken shopping list until players start forgetting; find the 'dumb zone' length."
+    },
+    {
+     "name": "Chaining sessions (Ralph loop)",
+     "category": "agents",
+     "kid_explanation": "Big jobs can be split across several fresh AI sessions that pass notes to each other, so it doesn't fall apart halfway.",
+     "analogy": "A relay race where each runner hands over the baton with a note.",
+     "demo_idea": "Relay drawing: each kid adds one part, reading a handover note from the last."
+    },
+    {
+     "name": "Security and learning from bugs",
+     "category": "safety-ethics",
+     "kid_explanation": "Plan for safety from the start, and every time something breaks, write down a rule so it doesn't happen again.",
+     "analogy": "Putting a lock on your diary before writing in it, and adding a new rule after someone peeks.",
+     "demo_idea": "Keep a 'lessons book': after each mistake in a game, add a rule that stops it repeating."
+    }
+   ],
+   "key_takeaways": [
+    "Direct agents with plans instead of prompting and hoping.",
+    "Make agents prove their work and watch for the 'dumb zone'.",
+    "Build security in early and turn every bug into a permanent rule."
+   ]
+  },
+  {
+   "id": "DTCyvo6cC54",
+   "title": "Every Level of a Claude Second Brain Explained",
+   "concepts": [
+    {
+     "name": "Second brain for AI",
+     "category": "memory-knowledge",
+     "kid_explanation": "A second brain is an organised set of notes your AI can read so you don't have to re-explain things every time.",
+     "analogy": "A shared class notebook so a new helper can catch up without asking everyone.",
+     "demo_idea": "Make a 'class notebook' of key facts; a newcomer answers questions using only it."
+    },
+    {
+     "name": "Router file (CLAUDE.md)",
+     "category": "memory-knowledge",
+     "kid_explanation": "The simplest level is one instructions file that tells the AI where to look for information.",
+     "analogy": "A map at the entrance of a zoo showing where every animal is.",
+     "demo_idea": "Draw a map of your classroom showing where each supply is; test it with a blindfolded-then-unblinded partner."
+    },
+    {
+     "name": "Levels of complexity",
+     "category": "memory-knowledge",
+     "kid_explanation": "Second brains go from simple notes up to always-on systems that work by themselves.",
+     "analogy": "Bike levels: stabilisers, then a normal bike, then a motorbike.",
+     "demo_idea": "Arrange five cards from simplest to most complex note systems and explain each step up."
+    },
+    {
+     "name": "Pick the lowest level that works",
+     "category": "ai-basics",
+     "kid_explanation": "You don't need the fanciest system; choose the simplest one that fixes your actual problem.",
+     "analogy": "You don't need a truck to carry one apple.",
+     "demo_idea": "Given a problem card, pick the simplest tool from a set that solves it."
+    },
+    {
+     "name": "Always-on autonomous agents",
+     "category": "automation",
+     "kid_explanation": "At the top level, an AI system can run all the time and do tasks on its own without being asked each time.",
+     "analogy": "A robot vacuum that cleans on a schedule by itself.",
+     "demo_idea": "Design a 'robot schedule' card listing what an always-on helper would do each hour."
+    }
+   ],
+   "key_takeaways": [
+    "Second brains stop you re-explaining things to your AI.",
+    "There are five levels, from a router file to an always-on system.",
+    "Pick the lowest level that solves your real pain."
+   ]
+  }
+ ]
+}

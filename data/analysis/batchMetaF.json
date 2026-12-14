@@ -1,0 +1,728 @@
+{
+  "source": "metadata",
+  "videos": [
+    {
+      "id": "CvA8-aScqio",
+      "title": "We Might Actually Need to Stop AI",
+      "concepts": [
+        {
+          "name": "The AI race",
+          "category": "safety-ethics",
+          "kid_explanation": "A few big companies are racing to build the smartest AI first. Racing makes them move fast, and moving fast can mean skipping careful safety checks.",
+          "analogy": "Kids racing to finish a LEGO tower first: the fastest tower is often the wobbliest one.",
+          "demo_idea": "Two teams build card towers: one gets 30 seconds, one gets 3 minutes. Test both with a gentle puff of air and compare which one survives."
+        },
+        {
+          "name": "Why slow down AI?",
+          "category": "safety-ethics",
+          "kid_explanation": "Even the companies building AI have said the world may need a way to slow it down, so people have time to make sure it stays safe and helpful.",
+          "analogy": "A bike with really strong brakes can go downhill safely; brakes don't mean you hate bikes.",
+          "demo_idea": "Roll a toy car down a ramp with and without a 'speed bump' (a folded paper strip) and discuss when a slower speed is the smarter choice."
+        },
+        {
+          "name": "Could a global pause work?",
+          "category": "safety-ethics",
+          "kid_explanation": "A pause only works if everyone agrees to it. If one team keeps going while the others stop, the others worry they'll fall behind.",
+          "analogy": "Musical statues: the game only works if every player freezes when the music stops.",
+          "demo_idea": "Play a 'freeze' game where one secret player is allowed to keep moving. Talk about how trust and checking are needed for rules everyone follows."
+        },
+        {
+          "name": "Bet on your own skills",
+          "category": "ai-basics",
+          "kid_explanation": "You can't control what big AI companies do, but you can control how good you get at using AI tools wisely.",
+          "analogy": "You can't control the weather, but you can learn to swim, ride a bike, and pack the right coat.",
+          "demo_idea": "Make two lists: 'things I can control' and 'things I can't' about AI, then pick one skill from the first list to practise this week."
+        }
+      ],
+      "key_takeaways": [
+        "The biggest AI labs themselves have called for ways to slow AI development down.",
+        "Stopping is hard because competitors fear falling behind, so any pause needs worldwide agreement.",
+        "Many members of the public don't yet understand how fast AI is changing.",
+        "The thing you fully control is how skilled you become at using AI."
+      ]
+    },
+    {
+      "id": "3XIGcM7VICc",
+      "title": "Learn These 6 AI Skills Now (Before Everyone Else Does)",
+      "concepts": [
+        {
+          "name": "AI is changing jobs",
+          "category": "ai-basics",
+          "kid_explanation": "AI can now do parts of many jobs, so lots of jobs will change. People who learn to work alongside AI will be ready for those changes.",
+          "analogy": "When calculators arrived, people who did maths by hand learned to use calculators and got even faster.",
+          "demo_idea": "Time yourself adding ten big numbers by hand, then with a calculator. Discuss which parts still needed your brain (checking, choosing the problem)."
+        },
+        {
+          "name": "Be the AI helper on your team",
+          "category": "ai-basics",
+          "kid_explanation": "One great skill is being the person who knows how to use AI tools and can show others how to use them too.",
+          "analogy": "The classmate who knows how to fix the classroom printer becomes the one everyone asks for help.",
+          "demo_idea": "Learn one small AI trick (like asking for a quiz on a topic) and teach it to a family member in under 2 minutes."
+        },
+        {
+          "name": "Not every task needs AI",
+          "category": "ai-basics",
+          "kid_explanation": "A smart AI user knows when a simple tool or a normal method is faster and better than using AI.",
+          "analogy": "You don't need a power drill to push in a thumbtack.",
+          "demo_idea": "Sort task cards (spell a word, write a poem, turn on a light, plan a party) into 'AI helps' and 'no AI needed' piles and explain each choice."
+        },
+        {
+          "name": "More than one way to earn",
+          "category": "business-money",
+          "kid_explanation": "Having more than one way to earn money is like a safety net: if one stops, the others keep going.",
+          "analogy": "A table with four legs stays standing even if one leg wobbles; a table with one leg falls over.",
+          "demo_idea": "Balance a book on one pencil vs four pencils and see which setup survives when you remove a support."
+        }
+      ],
+      "key_takeaways": [
+        "AI will reshape many jobs, but you don't need to switch careers to stay ahead.",
+        "Being the go-to AI person on a team is a valuable skill.",
+        "Knowing when NOT to use AI is itself a skill.",
+        "Multiple income streams act as your own safety net."
+      ]
+    },
+    {
+      "id": "ONmaDdOBGig",
+      "title": "Claude Fable 5 Made This Entire Video By Itself.",
+      "concepts": [
+        {
+          "name": "One prompt, whole project",
+          "category": "agents",
+          "kid_explanation": "An AI agent was given a single instruction and then worked on its own for a long time to make a complete video without a human helping.",
+          "analogy": "Telling a very capable helper 'make a birthday card' and coming back to find it drawn, written, and decorated.",
+          "demo_idea": "Give a friend one sentence of instructions for a drawing and leave the room. Compare what they made to what you imagined."
+        },
+        {
+          "name": "A production pipeline",
+          "category": "automation",
+          "kid_explanation": "Making a video has many steps: script, voice, pictures, animations, and editing. The AI did each step in order, passing its work to the next.",
+          "analogy": "A sandwich assembly line: bread, then filling, then cutting, then wrapping.",
+          "demo_idea": "Build a paper 'video' as a pipeline: one person writes a 3-line script, the next draws 3 frames, the next adds captions, the next staples it into a flipbook."
+        },
+        {
+          "name": "Benchmarks",
+          "category": "ai-models",
+          "kid_explanation": "Benchmarks are tests that let people compare how good different AI models are at things like coding or answering questions.",
+          "analogy": "A sports day where every runner does the same 100m race so you can fairly compare times.",
+          "demo_idea": "Create a 5-question 'benchmark' quiz and give it to two family members, then compare scores and talk about what the test does and doesn't measure."
+        },
+        {
+          "name": "AI voice and face copies",
+          "category": "safety-ethics",
+          "kid_explanation": "AI can copy a real person's voice and make a talking avatar of them. That is powerful, so it should only be done with that person's permission.",
+          "analogy": "A super-realistic mask: fun for a play, but not okay to use to pretend to be someone else.",
+          "demo_idea": "Record a sentence, then have someone try to imitate your voice. Discuss how you'd know which one is real and why permission matters."
+        }
+      ],
+      "key_takeaways": [
+        "A single prompt to an AI agent produced a finished video with no human filming or editing.",
+        "The AI handled script, voice cloning, avatar, motion graphics, and editing as a step-by-step pipeline.",
+        "Benchmarks help compare new models, but the video also flags warnings about these abilities."
+      ]
+    },
+    {
+      "id": "diY71x7GUjI",
+      "title": "From Zero to Head of AI in 1 Year (as a regular person)",
+      "concepts": [
+        {
+          "name": "Learning AI tools from scratch",
+          "category": "automation",
+          "kid_explanation": "A person with no AI background learned automation and AI coding tools step by step and became her company's AI leader within about a year.",
+          "analogy": "Learning to swim: you start in the shallow end, and with daily practice you end up swimming lengths.",
+          "demo_idea": "Pick one new skill (a card trick, a knot) and practise 5 minutes a day for a week, noting progress each day."
+        },
+        {
+          "name": "Show what you've built",
+          "category": "business-money",
+          "kid_explanation": "Instead of just saying 'I know AI', showing real things you made proves you can do it.",
+          "analogy": "A baker gets hired faster by bringing a cake than by describing one.",
+          "demo_idea": "Make a mini 'portfolio' box of three things you've built or made, and present each one in 30 seconds."
+        },
+        {
+          "name": "Building in public",
+          "category": "business-money",
+          "kid_explanation": "Sharing what you're learning while you learn it helps other people find you and see your progress.",
+          "analogy": "A garden you grow at the front of the house: neighbours see it grow and ask you for tips.",
+          "demo_idea": "Keep a class 'learning wall' where each day you pin one thing you figured out."
+        },
+        {
+          "name": "Judgment still matters",
+          "category": "ai-basics",
+          "kid_explanation": "AI can do lots of work, but a person still needs to decide what's good, what's right, and what to do next.",
+          "analogy": "A GPS suggests a route, but the driver decides if the road looks safe.",
+          "demo_idea": "Ask an AI (with a grown-up) for three ideas for a weekend activity, then decide which is best and explain why."
+        }
+      ],
+      "key_takeaways": [
+        "A regular person went from being laid off to Head of AI in about a year.",
+        "She learned automation (n8n) and AI coding (Claude Code) from zero.",
+        "Building in public and showing real projects beat a traditional resume.",
+        "The key interview question was simply: what have you built?"
+      ]
+    },
+    {
+      "id": "8QQ_INxAhRs",
+      "title": "I Turned Claude Into the Ultimate Second Brain",
+      "concepts": [
+        {
+          "name": "Second brain",
+          "category": "memory-knowledge",
+          "kid_explanation": "A second brain is an organised place where you store your notes and information so an AI can use it to help you.",
+          "analogy": "A super-organised school backpack where every folder is labelled so you can find anything fast.",
+          "demo_idea": "Organise a messy pile of papers into labelled folders, then time how long it takes someone to find a specific sheet before and after."
+        },
+        {
+          "name": "Context: a routing tree",
+          "category": "memory-knowledge",
+          "kid_explanation": "Context means the background info the AI needs. A routing tree is a map of folders that points the AI to the right info.",
+          "analogy": "Signposts in a theme park pointing you to each area.",
+          "demo_idea": "Draw a tree diagram of your life (school, hobbies, family) with branches, and practise 'routing' questions to the right branch."
+        },
+        {
+          "name": "Connections: static vs live data",
+          "category": "tools-skills",
+          "kid_explanation": "Some info stays the same (like your birthday) and some changes all the time (like the weather). The AI needs connections to fetch the changing stuff.",
+          "analogy": "A printed map (static) vs a live traffic app (live).",
+          "demo_idea": "List facts about yourself, then colour-code them: blue for never changes, red for changes daily."
+        },
+        {
+          "name": "Capabilities: skills and workflows",
+          "category": "tools-skills",
+          "kid_explanation": "Skills are saved instructions that teach the AI how to do a certain job the same good way every time.",
+          "analogy": "A recipe card: anyone following it makes the same pancakes.",
+          "demo_idea": "Write a step-by-step 'skill card' for making a paper aeroplane and see if someone else can follow it exactly."
+        },
+        {
+          "name": "Cadence: automating on a schedule",
+          "category": "automation",
+          "kid_explanation": "Cadence means setting the AI to do jobs automatically at set times, even while you sleep.",
+          "analogy": "An alarm clock or a timer on a garden sprinkler.",
+          "demo_idea": "Set a kitchen timer to trigger a 'task' (flip a card, ring a bell) every 2 minutes and see how a schedule does work without reminding."
+        }
+      ],
+      "key_takeaways": [
+        "A second brain holds your life and work info so AI can understand and help you.",
+        "The Four Cs framework: context, connections, capabilities, cadence.",
+        "Good folder organisation acts like a routing tree for the AI.",
+        "Scheduled automations let the system keep working while you sleep."
+      ]
+    },
+    {
+      "id": "dYrrEKXtttk",
+      "title": "Claude Mythos is Finally Here.",
+      "concepts": [
+        {
+          "name": "Model families and tiers",
+          "category": "ai-models",
+          "kid_explanation": "AI companies release different models, some bigger and smarter than others. A new 'Mythos-class' model sits above the previous top model.",
+          "analogy": "Belt colours in karate: each new belt means a higher level.",
+          "demo_idea": "Line up toy cars or blocks by size and label them like model tiers, then discuss why you'd use a small one for easy jobs."
+        },
+        {
+          "name": "Benchmark jumps",
+          "category": "ai-models",
+          "kid_explanation": "New models are tested on coding, knowledge work, and understanding pictures, and their scores show how much they've improved.",
+          "analogy": "Checking your height on a door frame every year to see how much you've grown.",
+          "demo_idea": "Do a quick reaction-time test three times and chart the scores to see 'improvement' like a benchmark chart."
+        },
+        {
+          "name": "Safety and cyber risk",
+          "category": "safety-ethics",
+          "kid_explanation": "The smarter an AI gets, the more careful companies must be, because it could be misused for things like breaking into computers.",
+          "analogy": "A master key that opens many doors needs to be kept very safe.",
+          "demo_idea": "Design a 'lock' puzzle and discuss who should be allowed the key, and why some powerful tools are only shared with trusted partners."
+        },
+        {
+          "name": "Agentic loops",
+          "category": "agents",
+          "kid_explanation": "An agentic loop is when AI tries something, checks the result, and tries again until the job is done.",
+          "analogy": "Shooting basketball free throws: throw, see where it lands, adjust, throw again.",
+          "demo_idea": "Toss paper balls into a bin from far away, adjusting each throw based on the last miss; count tries until you score."
+        },
+        {
+          "name": "Effort levels",
+          "category": "ai-models",
+          "kid_explanation": "You can tell some AI models how hard to think. More effort gives better answers but takes longer and costs more.",
+          "analogy": "Quickly scribbling a drawing vs carefully colouring it in.",
+          "demo_idea": "Solve a maze in 10 seconds vs 1 minute and compare how many wrong turns you made."
+        }
+      ],
+      "key_takeaways": [
+        "A new Mythos-class model was released above the previous top tier, with a more powerful one kept to select partners.",
+        "Free access on consumer plans was only for a limited time, so pricing matters.",
+        "Benchmarks jumped in coding, knowledge work, and vision, alongside safety and cyber-risk concerns.",
+        "Agentic loops and effort levels change how you get work done with the model."
+      ]
+    },
+    {
+      "id": "e18sdZLwP7o",
+      "title": "How to Build Claude Subagents Better Than 99% of People",
+      "concepts": [
+        {
+          "name": "What is a subagent?",
+          "category": "agents",
+          "kid_explanation": "A subagent is a helper AI that the main AI sends off to do one job, so the main AI's memory doesn't get cluttered.",
+          "analogy": "A head chef sending an assistant to chop onions so the chef can focus on the main dish.",
+          "demo_idea": "Play 'boss and helpers': the boss must solve a puzzle while helpers fetch clues from around the room and only report back the answer."
+        },
+        {
+          "name": "Keeping context clean",
+          "category": "memory-knowledge",
+          "kid_explanation": "An AI can only hold so much in its working memory. Letting helpers do messy work and send back short summaries keeps the main AI focused.",
+          "analogy": "A whiteboard: if you fill it with scribbles, there's no room for the important plan.",
+          "demo_idea": "Try remembering a 20-item list vs a 5-item summary list and see which one you recall better."
+        },
+        {
+          "name": "Descriptions decide who gets called",
+          "category": "tools-skills",
+          "kid_explanation": "Each helper has a short description. The main AI reads these to pick the right helper, and only loads the full details when needed.",
+          "analogy": "Book titles on a library shelf: you read the spine first and only open the book you need.",
+          "demo_idea": "Write one-line job descriptions for 5 'helpers', then hand out task cards and see if people pick the right helper just from the descriptions."
+        },
+        {
+          "name": "Skills vs subagents",
+          "category": "tools-skills",
+          "kid_explanation": "A skill is a set of instructions the AI follows itself; a subagent is a separate helper that goes and does the work.",
+          "analogy": "Reading a recipe to cook yourself (skill) vs asking a friend to cook it for you (subagent).",
+          "demo_idea": "Do one task yourself using an instruction card, then do the same task by giving the card to a friend; compare speed and your own tiredness."
+        },
+        {
+          "name": "Cheap specialists, smart boss",
+          "category": "business-money",
+          "kid_explanation": "You can use a smart, expensive AI as the boss and cheaper AIs as helpers for simple tasks to save money.",
+          "analogy": "A football coach plans the game while players each handle their own position.",
+          "demo_idea": "Give pretend coins: 'expert' costs 5 coins per task, 'helper' costs 1. Plan how to finish 10 tasks with only 20 coins."
+        },
+        {
+          "name": "Read-only helpers",
+          "category": "safety-ethics",
+          "kid_explanation": "Some helpers are only allowed to look at things, not change them, which keeps your work safe.",
+          "analogy": "A museum visitor can look at the paintings but not touch them.",
+          "demo_idea": "Give one helper a 'look only' badge and another a 'can edit' badge, then run a task and see how rules prevent accidents."
+        }
+      ],
+      "key_takeaways": [
+        "Subagents do focused jobs so the main AI's context stays clean.",
+        "Good descriptions let the right subagent be picked automatically.",
+        "Skills and subagents solve different problems; knowing when to use each matters.",
+        "A smart main model plus cheap specialist helpers saves money, and read-only helpers add safety."
+      ]
+    },
+    {
+      "id": "lkR6mvqQQlk",
+      "title": "Is Claude Mythos Coming?",
+      "concepts": [
+        {
+          "name": "Leaks vs launches",
+          "category": "ai-models",
+          "kid_explanation": "Seeing a hint of a new AI model online is not the same as it actually being released for everyone to use.",
+          "analogy": "Spotting a wrapped present under the tree doesn't mean it's your birthday yet.",
+          "demo_idea": "Show a 'clue' (a corner of a picture) and have people guess the full image, then reveal it and discuss how clues can mislead."
+        },
+        {
+          "name": "Hype and how to think clearly",
+          "category": "ai-basics",
+          "kid_explanation": "When lots of people get excited online, it can feel like something is certain even when the facts don't show it yet.",
+          "analogy": "A playground rumour that grows bigger each time it's passed on.",
+          "demo_idea": "Play 'telephone' with a sentence about a new gadget and compare the start and end versions."
+        },
+        {
+          "name": "Competition between AI labs",
+          "category": "ai-basics",
+          "kid_explanation": "AI companies watch each other closely, and one company's move can change when another releases something.",
+          "analogy": "Two ice-cream shops on the same street: when one adds a new flavour, the other responds.",
+          "demo_idea": "Role-play two 'companies' taking turns announcing products and deciding how to respond to each other."
+        },
+        {
+          "name": "Thinking in scenarios",
+          "category": "ai-basics",
+          "kid_explanation": "Instead of guessing one outcome, you can list a few possible futures and think about how likely each one is.",
+          "analogy": "Packing for a trip for sunny, rainy, and cold weather.",
+          "demo_idea": "Write three possible endings to a story and vote on which is most likely, explaining your reasons."
+        }
+      ],
+      "key_takeaways": [
+        "A leaked model name on an API isn't the same as a public launch.",
+        "Hype online can outpace the real evidence.",
+        "The new capability may simply arrive inside the next regular model version.",
+        "Competitors' moves can shape release timing, so consider multiple scenarios."
+      ]
+    },
+    {
+      "id": "NDeyhGnNECc",
+      "title": "AGI is Here. Anthropic Just Proved It.",
+      "concepts": [
+        {
+          "name": "What AGI means",
+          "category": "ai-basics",
+          "kid_explanation": "AGI stands for Artificial General Intelligence: AI that can do a wide range of thinking jobs about as well as people. People disagree on the exact definition.",
+          "analogy": "A Swiss Army knife that can do many jobs, not just a single screwdriver.",
+          "demo_idea": "List 10 jobs (write a poem, tie shoes, add numbers, cook) and vote on which ones today's AI can and can't do."
+        },
+        {
+          "name": "AI helping build AI",
+          "category": "ai-basics",
+          "kid_explanation": "An AI company reported that most of the code it ships is now written by its own AI, so AI is helping make the next AI.",
+          "analogy": "A robot in a factory that helps build the next, better robot.",
+          "demo_idea": "Use a folded paper template to make a better template, then use that one to make an even neater one."
+        },
+        {
+          "name": "Hidden risks",
+          "category": "safety-ethics",
+          "kid_explanation": "Some risks are hard to see because they build up slowly or happen inside systems we can't easily look into.",
+          "analogy": "A slow leak in a bike tyre you don't notice until it's flat.",
+          "demo_idea": "Poke a tiny hole in a cup of water and watch how long before anyone notices the level dropping."
+        },
+        {
+          "name": "The gap between people",
+          "category": "ai-basics",
+          "kid_explanation": "Some people use AI every day and others barely know about it, which can make a big gap in what people are able to do.",
+          "analogy": "One kid has a bike and another walks; over time the distance between them grows.",
+          "demo_idea": "Race two people to finish a task, one with a helpful tool and one without, then discuss fairness and access."
+        },
+        {
+          "name": "Future scenarios",
+          "category": "safety-ethics",
+          "kid_explanation": "Experts sketch out different ways the future could go with AI, from good to risky, so we can prepare.",
+          "analogy": "A weather forecast that gives chances of sun, rain, or storm.",
+          "demo_idea": "Draw three comic panels showing a good, okay, and worrying future with AI, and list one way to steer toward the good one."
+        }
+      ],
+      "key_takeaways": [
+        "A major AI company reported over 80% of its shipped code is written by its own AI.",
+        "By a practical definition, the video argues AGI is already here.",
+        "There are several possible paths forward, including risks that are hard to see.",
+        "A growing gap is forming between people who use AI and those who don't."
+      ]
+    },
+    {
+      "id": "c0kaKxM2pHg",
+      "title": "The Skill That 10x'd My Claude Code Projects",
+      "concepts": [
+        {
+          "name": "Getting knowledge out of your head",
+          "category": "memory-knowledge",
+          "kid_explanation": "The hardest part of teaching an AI a job is explaining everything you know, because a lot of it is only in your head.",
+          "analogy": "Explaining how to ride a bike: you know how, but it's hard to put into words.",
+          "demo_idea": "Write instructions for tying shoelaces, then have someone follow them exactly and see what you forgot to write."
+        },
+        {
+          "name": "The AI interviewer",
+          "category": "prompting",
+          "kid_explanation": "Instead of you writing everything, the AI asks you lots of questions until it understands the whole process.",
+          "analogy": "A detective asking question after question to solve a mystery.",
+          "demo_idea": "Play 20 questions where one person must learn how the other makes their favourite sandwich only by asking questions."
+        },
+        {
+          "name": "Checkpointing",
+          "category": "memory-knowledge",
+          "kid_explanation": "After every answer, the AI saves what it learned to a document, so nothing gets lost if something goes wrong.",
+          "analogy": "Save points in a video game.",
+          "demo_idea": "Build a block tower and take a photo after every 3 blocks; knock it over and rebuild from the last photo."
+        },
+        {
+          "name": "Front-loading context",
+          "category": "prompting",
+          "kid_explanation": "Giving the AI lots of useful information at the start means it gets things mostly right the first time, instead of needing lots of tries.",
+          "analogy": "Reading all the instructions before building flat-pack furniture saves you from taking it apart again.",
+          "demo_idea": "Draw a picture from a vague one-line description, then from a detailed description, and count how many redo's each needed to match the target."
+        }
+      ],
+      "key_takeaways": [
+        "Extracting what's in your head is the hardest part of building an AI system.",
+        "A 'grill me' skill interviews you relentlessly and writes answers to a knowledge doc.",
+        "Checkpointing after every answer prevents lost work.",
+        "Front-loading context gets skills close to right on the first try."
+      ]
+    },
+    {
+      "id": "vfWTyEreOEc",
+      "title": "I Tested Every Claude Code Feature, These 12 Are the Best",
+      "concepts": [
+        {
+          "name": "An AI toolbox of features",
+          "category": "tools-skills",
+          "kid_explanation": "An AI coding assistant comes with many different features, like tools in a toolbox, and each one helps with different jobs.",
+          "analogy": "A toolbox with a hammer, tape measure, and screwdriver for different jobs.",
+          "demo_idea": "Lay out household tools and match each one to a task card."
+        },
+        {
+          "name": "Ranking with a tier list",
+          "category": "ai-basics",
+          "kid_explanation": "A tier list sorts things from most useful (S tier) to least useful (D tier), based on clear reasons.",
+          "analogy": "Ranking your favourite snacks from best to worst.",
+          "demo_idea": "Make an S-to-D tier list of classroom supplies and explain why each landed where it did."
+        },
+        {
+          "name": "Value depends on how you use it",
+          "category": "ai-basics",
+          "kid_explanation": "The best feature for one person isn't always the best for another; it depends on what kind of work you do.",
+          "analogy": "A football is the best toy for a footballer but not for a swimmer.",
+          "demo_idea": "Have two people with different hobbies rank the same five items, then compare and discuss the differences."
+        },
+        {
+          "name": "Skills as the top feature",
+          "category": "tools-skills",
+          "kid_explanation": "Skills, saved instructions that teach the AI how to do a job, were ranked the number one feature for everyday work and automation.",
+          "analogy": "A recipe book the chef can open whenever a dish is ordered.",
+          "demo_idea": "Write a 'skill card' for a chore and let three different people follow it to see if they get the same result."
+        }
+      ],
+      "key_takeaways": [
+        "Claude Code features were ranked from D to S tier after hundreds of hours of use.",
+        "Rankings reflect knowledge work and automation, not heavy software engineering.",
+        "Skills came out as the number one feature.",
+        "Which features matter most depends on how you personally use the tool."
+      ]
+    },
+    {
+      "id": "NHFbAg2b54U",
+      "title": "100 Years of Artificial Intelligence Explained",
+      "concepts": [
+        {
+          "name": "Code-breaking roots",
+          "category": "ai-basics",
+          "kid_explanation": "Part of AI's story starts with cracking a secret code during a war, which pushed people to build thinking machines.",
+          "analogy": "A super-hard puzzle box that needed a machine to help open it.",
+          "demo_idea": "Make a simple letter-shift secret code and try cracking a friend's message by hand, then with a helper wheel."
+        },
+        {
+          "name": "Naming the field",
+          "category": "ai-basics",
+          "kid_explanation": "At some point scientists gave this new area of research a name: artificial intelligence.",
+          "analogy": "Naming a new club so everyone knows what it's about and can join.",
+          "demo_idea": "Invent a new field of study and debate what name best describes it."
+        },
+        {
+          "name": "Logic vs brain-like AI",
+          "category": "ai-basics",
+          "kid_explanation": "Early researchers argued whether AI should follow written rules like logic, or learn like a brain from examples.",
+          "analogy": "Learning a language from a grammar book vs learning it by living in the country.",
+          "demo_idea": "Teach 'cat vs dog' two ways: one group gets a rule list, the other sees 20 example pictures; test both on new pictures."
+        },
+        {
+          "name": "AI winters: boom then bust",
+          "category": "ai-basics",
+          "kid_explanation": "Twice, people got too excited about AI, it didn't deliver fast enough, and funding dried up. These quiet times are called AI winters.",
+          "analogy": "A new toy craze that everyone loves, then forgets, before it comes back even better.",
+          "demo_idea": "Draw a hype roller-coaster chart of excitement over time and mark the booms and winters."
+        },
+        {
+          "name": "Missing pieces unlock progress",
+          "category": "ai-basics",
+          "kid_explanation": "The brain-like approach many had written off only took off once a couple of key missing ingredients finally arrived.",
+          "analogy": "A great cake recipe that won't work until you get an oven and flour.",
+          "demo_idea": "Try building a working paper circuit missing the battery, then add it and see everything switch on."
+        },
+        {
+          "name": "AI beats a world champion",
+          "category": "ai-models",
+          "kid_explanation": "An AI made such a surprising move in a board game that it beat a world champion, showing machines can find new ideas.",
+          "analogy": "A new player inventing a trick shot nobody had tried before.",
+          "demo_idea": "Play noughts and crosses against a friend following a fixed strategy card, and look for a 'surprise' move that changes the game."
+        }
+      ],
+      "key_takeaways": [
+        "AI's history stretches back around a century, including wartime code-breaking.",
+        "The field split between logic rules and brain-like learning.",
+        "Two AI winters nearly ended the field.",
+        "The written-off brain-like approach won once missing pieces arrived, leading to landmark wins like beating a world champion."
+      ]
+    },
+    {
+      "id": "jZgcWCzxh1I",
+      "title": "Claude Code Dynamic Workflows Clearly Explained",
+      "concepts": [
+        {
+          "name": "The complexity ladder",
+          "category": "agents",
+          "kid_explanation": "AI tools go from simple to complex: skills, then helper agents, then teams of agents, then big workflows. Use the simplest step that works.",
+          "analogy": "Choosing between walking, a bike, a bus, or a plane depending on how far you're going.",
+          "demo_idea": "Put task cards on a paper ladder, placing each on the lowest rung that can handle it."
+        },
+        {
+          "name": "Dynamic workflows",
+          "category": "automation",
+          "kid_explanation": "A dynamic workflow splits a big job into many pieces that lots of AI helpers work on at once.",
+          "analogy": "A class doing a giant jigsaw where each group builds one section at the same time.",
+          "demo_idea": "Split a 100-piece puzzle among 4 people vs 1 person and time both."
+        },
+        {
+          "name": "Depth vs width",
+          "category": "agents",
+          "kid_explanation": "Some jobs need one AI to dig deep for a long time; others need many AIs spreading wide to cover lots of ground.",
+          "analogy": "One person digging a deep well vs many people raking a wide field.",
+          "demo_idea": "Compare one person solving a hard riddle vs four people each searching one corner of a room for hidden items."
+        },
+        {
+          "name": "Token costs add up",
+          "category": "business-money",
+          "kid_explanation": "Every word an AI reads or writes costs a bit. Running many AIs at once can use up your allowance really fast.",
+          "analogy": "Leaving every tap in the house running: the water bill shoots up.",
+          "demo_idea": "Give everyone 20 beads as 'tokens'; each helper uses 2 beads per step. See how fast a big team runs out."
+        },
+        {
+          "name": "Do you actually need it?",
+          "category": "tools-skills",
+          "kid_explanation": "Before using a powerful, expensive mode, ask whether the job really needs it. Hidden power modes can burn through your limits.",
+          "analogy": "You don't hire a moving truck to carry one backpack.",
+          "demo_idea": "Sort job cards into 'simple tool is fine' or 'needs the big machine', and explain the cost of choosing wrong."
+        }
+      ],
+      "key_takeaways": [
+        "Dynamic workflows sit at the top of a ladder above skills, subagents, and agent teams.",
+        "Goals go deep; workflows go wide across many parallel agents.",
+        "Workflows can consume huge amounts of tokens, so cost matters.",
+        "Ask whether a task truly needs a workflow before running one, and watch out for heavy modes."
+      ]
+    },
+    {
+      "id": "0WDkwMxj13s",
+      "title": "I Turned Claude Opus 4.8 Into My Entire AI Operating System",
+      "concepts": [
+        {
+          "name": "AI operating system",
+          "category": "memory-knowledge",
+          "kid_explanation": "An AI operating system is one home base where the AI has your info, tools, and routines, so you don't keep jumping between apps.",
+          "analogy": "A control room where all the screens and buttons are in one place.",
+          "demo_idea": "Build a 'command centre' desk with everything you need for homework, then time a task vs a messy desk."
+        },
+        {
+          "name": "Context is king",
+          "category": "memory-knowledge",
+          "kid_explanation": "The more useful background info the AI has, the better it can help you.",
+          "analogy": "A new babysitter does a much better job if you give them a note about the kids' routines.",
+          "demo_idea": "Ask a friend to pick a gift for someone they don't know, then again after reading a fact sheet about that person."
+        },
+        {
+          "name": "One source of truth",
+          "category": "memory-knowledge",
+          "kid_explanation": "Keep each piece of info in just one place so the AI never gets mixed up by different versions.",
+          "analogy": "One official class calendar instead of five different handwritten ones.",
+          "demo_idea": "Give two people different 'versions' of the same schedule and see the confusion, then fix it with one shared sheet."
+        },
+        {
+          "name": "The bike method: gradual trust",
+          "category": "safety-ethics",
+          "kid_explanation": "Give an AI agent more freedom slowly, like learning to ride a bike, only after it has shown it can handle each step safely.",
+          "analogy": "Training wheels first, then a hand on the seat, then riding solo.",
+          "demo_idea": "Guide a blindfolded partner through an obstacle course, giving fewer instructions each round as they prove they're safe."
+        },
+        {
+          "name": "Building skills",
+          "category": "tools-skills",
+          "kid_explanation": "Skills are saved instructions that teach the AI how to do your regular tasks your way.",
+          "analogy": "A recipe card box for all your family's favourite meals.",
+          "demo_idea": "Write a skill card for a morning routine and have someone follow it exactly."
+        },
+        {
+          "name": "AI as a mentor",
+          "category": "ai-basics",
+          "kid_explanation": "Because the AI knows your goals and info, it can act like a coach that gives advice and helps you improve.",
+          "analogy": "A sports coach who knows your strengths and weak spots.",
+          "demo_idea": "With a grown-up, tell an AI your goal for a hobby and ask for a 3-step practice plan, then try it."
+        }
+      ],
+      "key_takeaways": [
+        "An AI OS gathers your context and tools in one place to replace constant tab switching.",
+        "The Four C's: context, connections, capabilities, cadence.",
+        "Organise files with one source of truth.",
+        "Use the bike method to give agents more autonomy gradually and safely."
+      ]
+    },
+    {
+      "id": "q5lg3npxjAc",
+      "title": "Opus 4.8 Just Dropped. Here's How To Actually Use It.",
+      "concepts": [
+        {
+          "name": "New model versions",
+          "category": "ai-models",
+          "kid_explanation": "AI companies keep releasing improved versions of their models, each fixing problems from the last one.",
+          "analogy": "A new version of your favourite game that fixes bugs and adds features.",
+          "demo_idea": "Make a paper aeroplane, note what went wrong, and build version 2 and 3 with fixes."
+        },
+        {
+          "name": "Effort levels",
+          "category": "ai-models",
+          "kid_explanation": "You can choose how hard the AI thinks: low for quick jobs, high for tricky ones.",
+          "analogy": "A dimmer switch on a light.",
+          "demo_idea": "Answer riddles with 5 seconds vs 30 seconds of thinking and compare accuracy."
+        },
+        {
+          "name": "Benchmarks aren't everything",
+          "category": "ai-models",
+          "kid_explanation": "Test scores show part of the story, but how a model works on your real tasks matters more.",
+          "analogy": "A car's top speed doesn't tell you if it's comfy for a road trip.",
+          "demo_idea": "Compare two pens by a 'score' (ink length) and then by actually writing a page; see if the winner changes."
+        },
+        {
+          "name": "An honest AI",
+          "category": "safety-ethics",
+          "kid_explanation": "A better AI admits when it's unsure or when something didn't work, instead of pretending.",
+          "analogy": "A friend who says 'I don't know' instead of making up directions.",
+          "demo_idea": "Quiz game where saying 'I'm not sure' earns a point but a wrong confident answer loses one."
+        },
+        {
+          "name": "Read the manual for new models",
+          "category": "prompting",
+          "kid_explanation": "A new model may need to be asked in a different way, so reading the company's prompting tips helps you get the best results.",
+          "analogy": "A new board game plays better once you've read its rulebook, even if it looks like an old one.",
+          "demo_idea": "Play a familiar game with one secret rule change; players who read the new rule card win more."
+        }
+      ],
+      "key_takeaways": [
+        "Opus 4.8 improved on 4.7's pain points with strong benchmark results.",
+        "Effort levels and workflows change how you should use it.",
+        "Benchmarks only tell part of the story.",
+        "It has an honesty upgrade, and you should adjust your prompting instead of using it exactly like 4.7."
+      ]
+    },
+    {
+      "id": "RLjaUES9P8A",
+      "title": "100 Hours Testing Claude Code vs ChatGPT Codex (honest results)",
+      "concepts": [
+        {
+          "name": "Coding agents",
+          "category": "building-apps",
+          "kid_explanation": "Coding agents are AIs that can write and fix computer programs for you when you describe what you want.",
+          "analogy": "A builder who constructs a treehouse from your drawing.",
+          "demo_idea": "Describe a simple drawing in words while a partner draws it, then refine your description to fix mistakes."
+        },
+        {
+          "name": "A fair head-to-head test",
+          "category": "ai-models",
+          "kid_explanation": "To compare two AI tools fairly, give them the exact same tasks and judge the results the same way.",
+          "analogy": "A taste test where both cakes use the same recipe and judges don't know which is which.",
+          "demo_idea": "Blind-test two brands of crisps with the same questions for each taster and tally the results."
+        },
+        {
+          "name": "Building real things: reports, pages, dashboards",
+          "category": "building-apps",
+          "kid_explanation": "The tools were tested by building useful things like a report, a website landing page, and a dashboard.",
+          "analogy": "Testing two chefs by having both cook a starter, main, and dessert.",
+          "demo_idea": "Design a poster 'landing page' for a pretend lemonade stand on paper and compare two versions."
+        },
+        {
+          "name": "Pricing and limits",
+          "category": "business-money",
+          "kid_explanation": "AI tools cost money and have usage limits, so the best choice depends on what you get for the price.",
+          "analogy": "Comparing two phone plans: one cheaper, one with more data.",
+          "demo_idea": "With a pretend budget, choose between two 'plans' with different prices and limits for a week of tasks."
+        },
+        {
+          "name": "Choosing the right tool",
+          "category": "tools-skills",
+          "kid_explanation": "Neither tool is perfect; what matters is picking the one that fits your job and learning to use it well.",
+          "analogy": "Picking a pencil or a paintbrush depending on the picture you want to make.",
+          "demo_idea": "Try drawing the same picture with a pencil and with crayons and decide which fits the job better."
+        }
+      ],
+      "key_takeaways": [
+        "Claude Code and Codex were compared side by side with identical prompts and builds.",
+        "Tests included a report, a landing page, and a dashboard.",
+        "Pricing and usage limits are a big factor in choosing.",
+        "The right coding agent depends on your needs, and your mindset matters more than the tool."
+      ]
+    }
+  ]
+}

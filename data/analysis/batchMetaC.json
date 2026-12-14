@@ -1,0 +1,697 @@
+{
+  "source": "metadata",
+  "videos": [
+    {
+      "id": "NyfYxpXiw_0",
+      "title": "Every Grok Bot Concept Explained for Normal People",
+      "concepts": [
+        {
+          "name": "Bot templates",
+          "category": "agents",
+          "kid_explanation": "A template is a ready-made starting design for a bot, so you don't have to build it from nothing every time.",
+          "analogy": "Like a cookie cutter: press it once and you get the same shape every time, then add your own sprinkles.",
+          "demo_idea": "Give kids a blank 'bot card' template (name, job, tools, rules) and have them fill in three different bots from it."
+        },
+        {
+          "name": "Context and memory",
+          "category": "memory-knowledge",
+          "kid_explanation": "Context is what the bot knows right now; memory is what it keeps and remembers for next time.",
+          "analogy": "Context is what's on your desk today; memory is the notebook in your backpack you bring back tomorrow.",
+          "demo_idea": "Play a guessing game where one player can only use facts written on sticky notes; add or remove notes and see how answers change."
+        },
+        {
+          "name": "The agent's own computer",
+          "category": "tools-skills",
+          "kid_explanation": "Some bots get their own computer to work on, so they can open programs and do tasks like a person would.",
+          "analogy": "Like giving a helper their own workbench with tools instead of just shouting instructions from across the room.",
+          "demo_idea": "One child acts as the 'bot' at a table with a few objects; another gives step-by-step instructions to complete a small task using only those objects."
+        },
+        {
+          "name": "Skills and routines",
+          "category": "tools-skills",
+          "kid_explanation": "A skill is a saved how-to the bot can reuse; a routine is a job it does on a schedule, like every morning.",
+          "analogy": "A skill is a recipe card; a routine is the alarm clock that says 'bake the bread at 8am every day'.",
+          "demo_idea": "Write a recipe card for making a paper plane (skill), then set a timer so the 'bot' makes one every time it rings (routine)."
+        },
+        {
+          "name": "Webhooks and event triggers",
+          "category": "automation",
+          "kid_explanation": "A trigger wakes a bot up when something happens, like a new email arriving, instead of the bot checking all the time.",
+          "analogy": "A doorbell: you don't stand at the door all day, you only go when it rings.",
+          "demo_idea": "Rig a string with a bell; when someone pulls it (the event), the 'bot' player must run and do a job."
+        },
+        {
+          "name": "Bots working together and monitoring",
+          "category": "agents",
+          "kid_explanation": "Bots can hand jobs to each other like a relay team, and people watch logs and usage to make sure they behave.",
+          "analogy": "A relay race where each runner passes the baton, with a coach writing down every lap time.",
+          "demo_idea": "Pass a message down a line of 'bots' who each add one step, while a 'monitor' writes a log of who did what."
+        }
+      ],
+      "key_takeaways": [
+        "Bots need context and memory to do useful work.",
+        "Skills are reusable instructions; routines and triggers decide when bots act.",
+        "Several bots can pass work between each other.",
+        "Logging and usage controls keep you in charge of what bots do."
+      ]
+    },
+    {
+      "id": "4hKJ9X6rGFo",
+      "title": "Build & Sell Grok Bots (2 Hour Course)",
+      "concepts": [
+        {
+          "name": "The Four Cs: context, connections, capabilities, cadence",
+          "category": "agents",
+          "kid_explanation": "A good AI teammate needs to know about your world, be plugged into your tools, have skills, and have a schedule.",
+          "analogy": "Like setting up a new classmate: tell them about the class, give them a locker key, teach them jobs, and give them a timetable.",
+          "demo_idea": "Build a 'robot helper' poster with four boxes labelled Context, Connections, Capabilities, Cadence and fill each for a pretend classroom bot."
+        },
+        {
+          "name": "Business context",
+          "category": "memory-knowledge",
+          "kid_explanation": "Before a bot helps a business, you give it facts about that business so its answers fit.",
+          "analogy": "A substitute teacher reads the class notes before the lesson so they know everyone's names and rules.",
+          "demo_idea": "Ask a friend to write a thank-you note twice: once with no info, once after reading a card about who it's for. Compare."
+        },
+        {
+          "name": "Feedback loops",
+          "category": "agents",
+          "kid_explanation": "When a bot does something, you tell it what was good or bad so it does better next time.",
+          "analogy": "Like a coach watching your football kick and saying 'aim a bit lower' until you score.",
+          "demo_idea": "Throw paper balls at a bin blindfolded; a partner gives feedback after each throw. Count how many throws it takes to score."
+        },
+        {
+          "name": "Multi-agent delegation",
+          "category": "agents",
+          "kid_explanation": "One lead bot can split a big job and give parts to specialist bots, like an inbox bot, a video bot and a marketing bot.",
+          "analogy": "A head chef tells one cook to chop, one to fry and one to plate, instead of doing everything alone.",
+          "demo_idea": "Split a group task (build a Lego house) between a 'manager' and 'specialist' kids who each only do walls, roof or doors."
+        },
+        {
+          "name": "Shared memory and shared files",
+          "category": "memory-knowledge",
+          "kid_explanation": "Bots on the same team can read from the same place so they all know the same facts.",
+          "analogy": "A class whiteboard everyone can read and write on, so nobody is out of date.",
+          "demo_idea": "Put a shared notebook in the middle; each 'bot' must check it before answering a question."
+        },
+        {
+          "name": "Selling bot setups as a service",
+          "category": "business-money",
+          "kid_explanation": "People can get paid to set up AI helper teams for businesses that don't know how.",
+          "analogy": "Like someone who gets paid to set up a new games console and all the controllers for a family.",
+          "demo_idea": "Role-play a lemonade-stand pitch where kids 'sell' setting up a helper bot to a pretend shop owner."
+        }
+      ],
+      "key_takeaways": [
+        "Use context, connections, capabilities and cadence to design bot teams.",
+        "Bots improve with feedback and saved skills.",
+        "A lead bot can delegate to specialist bots and log work in shared tools.",
+        "Routines and triggers from tools like Slack keep work moving.",
+        "Setting up bot teams can be sold as a service."
+      ]
+    },
+    {
+      "id": "PYjbeY8sGLs",
+      "title": "I Cloned Calendly and Now It’s Free Forever",
+      "concepts": [
+        {
+          "name": "Building an app with AI prompts",
+          "category": "building-apps",
+          "kid_explanation": "You can describe the app you want to an AI coding helper, and it writes the code in steps.",
+          "analogy": "Like telling a builder 'I want a treehouse with a ladder and a window' and they build it piece by piece.",
+          "demo_idea": "Write five short 'build steps' for a pretend booking app on cards and have a partner draw each screen from the cards alone."
+        },
+        {
+          "name": "Agents testing their own work",
+          "category": "building-apps",
+          "kid_explanation": "AI helpers can run tests to check the app works, then fix what broke.",
+          "analogy": "Like baking a cake, tasting it, then adding sugar if it's not sweet enough.",
+          "demo_idea": "Build a marble run, test it, fix where the marble falls off, and repeat."
+        },
+        {
+          "name": "Humans still fix what AI misses",
+          "category": "safety-ethics",
+          "kid_explanation": "AI can build a lot, but a person still needs to check how easy the app is to use and fix small problems.",
+          "analogy": "A robot vacuum cleans most of the floor, but you still pick up the sock it got stuck on.",
+          "demo_idea": "Have kids use a paper prototype and list three things that feel confusing, then redesign them."
+        },
+        {
+          "name": "Owning your own software",
+          "category": "business-money",
+          "kid_explanation": "Instead of paying every month to use someone else's app, you can build and own a version yourself.",
+          "analogy": "Growing your own tomatoes instead of buying them from the shop every week.",
+          "demo_idea": "Compare cost cards: 'rent a bike each week' vs 'build/own a bike once' and total them over a year."
+        },
+        {
+          "name": "Real cost and time of AI builds",
+          "category": "business-money",
+          "kid_explanation": "Building with AI still takes time and money, like paying for the AI's work and waiting for it to finish.",
+          "analogy": "Even a fast pizza oven needs electricity and a few minutes to cook.",
+          "demo_idea": "Keep a 'build receipt' while making a paper craft: minutes spent, pieces used, and a pretend price per piece."
+        }
+      ],
+      "key_takeaways": [
+        "A working scheduling app was built from a handful of prompts.",
+        "Agents can test and fix their own code in loops.",
+        "AI still missed usability details a human had to fix.",
+        "Owning software can replace paying for a subscription, but building has real costs."
+      ]
+    },
+    {
+      "id": "gQef3d3erOs",
+      "title": "Set Up a Personal Hermes in 14 Mins (no VPS or mac mini)",
+      "concepts": [
+        {
+          "name": "Managed hosting vs your own server",
+          "category": "building-apps",
+          "kid_explanation": "Your AI agent has to run on a computer somewhere; you can rent one that someone else looks after, or run your own.",
+          "analogy": "Renting a flat where the landlord fixes the boiler vs owning a house where you fix everything yourself.",
+          "demo_idea": "Sort cards of chores into 'I'd do it' vs 'the landlord does it' for a rented vs owned home."
+        },
+        {
+          "name": "Connecting an agent to chat apps",
+          "category": "tools-skills",
+          "kid_explanation": "You can link your AI helper to a messaging app so you can text it like a friend.",
+          "analogy": "Giving your helper a walkie-talkie so you can call them from anywhere.",
+          "demo_idea": "Use two paper cups and string as a 'chat line' to send the helper tasks."
+        },
+        {
+          "name": "API keys",
+          "category": "tools-skills",
+          "kid_explanation": "An API key is a secret password that lets your agent use another service, and you keep it hidden.",
+          "analogy": "A key to a clubhouse: whoever has it can get in, so you don't leave it lying around.",
+          "demo_idea": "Make a 'secret key' card that unlocks a box of tools; discuss where to hide it safely and what happens if it's lost."
+        },
+        {
+          "name": "Skills for an agent",
+          "category": "tools-skills",
+          "kid_explanation": "Skills are add-on abilities you give the agent so it knows how to do certain jobs.",
+          "analogy": "Adding new attachments to a vacuum cleaner so it can clean curtains or corners.",
+          "demo_idea": "Give a toy robot 'skill cards' (draw, count, sort) and ask it to do only tasks it has a card for."
+        },
+        {
+          "name": "Giving the agent your context",
+          "category": "memory-knowledge",
+          "kid_explanation": "Telling the agent about you and your work helps it give answers that fit you.",
+          "analogy": "A new babysitter reading the note about bedtimes and favourite snacks.",
+          "demo_idea": "Write an 'about me' card, then have a partner plan your perfect Saturday with and without it."
+        }
+      ],
+      "key_takeaways": [
+        "A personal agent can run on managed hosting without buying hardware.",
+        "Linking it to chat apps makes it easy to talk to.",
+        "Secret API keys connect it to other services.",
+        "Skills and personal context make it useful fast."
+      ]
+    },
+    {
+      "id": "bg0C-2iUUqM",
+      "title": "I Tested Claude Code vs. Codex on Design. It Wasn't Even Close.",
+      "concepts": [
+        {
+          "name": "Fair comparison tests",
+          "category": "ai-models",
+          "kid_explanation": "To compare two AI tools fairly, you give them exactly the same instructions and materials.",
+          "analogy": "A fair race: both runners start at the same line at the same time.",
+          "demo_idea": "Give two kids the same drawing instructions and crayons, then vote on results without knowing who drew which."
+        },
+        {
+          "name": "Tokens as a measure of work",
+          "category": "ai-basics",
+          "kid_explanation": "Tokens are small chunks of text the AI reads and writes; more tokens usually means more cost and time.",
+          "analogy": "Like counting Lego bricks used: bigger builds use more bricks and cost more.",
+          "demo_idea": "Split a sentence into word-pieces on cards and count them; compare a short vs long answer."
+        },
+        {
+          "name": "Speed, cost and quality trade-offs",
+          "category": "ai-models",
+          "kid_explanation": "One tool might be faster and cheaper, another might look nicer; you choose based on what matters.",
+          "analogy": "Choosing between a quick sandwich and a slow fancy dinner.",
+          "demo_idea": "Score two paper-plane designs on time to fold, paper used and distance flown; pick a winner for each score."
+        },
+        {
+          "name": "Detailed prompts make results similar",
+          "category": "prompting",
+          "kid_explanation": "When you give really detailed instructions, different AIs end up making very similar things.",
+          "analogy": "A very exact recipe makes two cooks bake almost the same cake.",
+          "demo_idea": "Give two kids vague vs very detailed drawing instructions for a house and compare how alike the drawings are."
+        }
+      ],
+      "key_takeaways": [
+        "Test AI tools with identical prompts and inputs.",
+        "Compare quality, time, tokens and cost, not just looks.",
+        "One tool won most design rounds while using far fewer tokens.",
+        "Detailed prompts shrink the difference between tools."
+      ]
+    },
+    {
+      "id": "DoHPZf7jEQ4",
+      "title": "The 3-Step System Behind My $20K/Month AI Agency Retainers",
+      "concepts": [
+        {
+          "name": "Find the real bottleneck",
+          "category": "business-money",
+          "kid_explanation": "Before building an AI helper, find the one thing slowing a business down most.",
+          "analogy": "A traffic jam is caused by one narrow bridge; widening other roads won't help.",
+          "demo_idea": "Pour rice through funnels of different widths joined together; find which narrow part slows the flow."
+        },
+        {
+          "name": "Pick one number to improve",
+          "category": "business-money",
+          "kid_explanation": "Choose one clear measurement, like hours saved, to prove your AI helper worked.",
+          "analogy": "A football team knows if it's winning by one number: goals.",
+          "demo_idea": "Pick one number to track (e.g. seconds to tidy a desk), try a trick to improve it, and measure before and after."
+        },
+        {
+          "name": "Value-based pricing",
+          "category": "business-money",
+          "kid_explanation": "You can charge based on how much your work helps someone, not just how long it took.",
+          "analogy": "A key that opens a treasure chest is worth more than the metal it's made of.",
+          "demo_idea": "Role-play: a helper saves a pretend shop 100 coins a week; discuss fair prices for the helper."
+        },
+        {
+          "name": "Projects vs ongoing retainers",
+          "category": "business-money",
+          "kid_explanation": "Instead of doing one job and leaving, you can be paid every month to keep improving things.",
+          "analogy": "One-off car wash vs a monthly plan where they keep the car clean all year.",
+          "demo_idea": "Compare earnings on a chart: one big payment once vs a smaller payment each month for a year."
+        },
+        {
+          "name": "Showing the value of automations",
+          "category": "business-money",
+          "kid_explanation": "Even a great AI tool can seem useless if the customer can't see what it changed.",
+          "analogy": "A cleaner tidies your room while you're out; you only notice if they tell you what they did.",
+          "demo_idea": "Do a hidden chore, then try explaining its value with and without a before/after photo."
+        }
+      ],
+      "key_takeaways": [
+        "A good automation still needs its value made visible to the client.",
+        "Diagnose the business's true constraint first.",
+        "Track a single KPI to prove impact.",
+        "Price on value created and move toward monthly retainers."
+      ]
+    },
+    {
+      "id": "ZzHsJW10iq4",
+      "title": "Everything Goldman Sachs Taught Me About AI (In 10 minutes)",
+      "concepts": [
+        {
+          "name": "AI can be confidently wrong",
+          "category": "safety-ethics",
+          "kid_explanation": "AI sometimes gives wrong answers while sounding totally sure, so you should check important things.",
+          "analogy": "A friend who confidently gives you directions but has never been to that town.",
+          "demo_idea": "Show three 'AI answers' with one hidden mistake each; kids play fact-detective to find them."
+        },
+        {
+          "name": "Your own data is valuable",
+          "category": "memory-knowledge",
+          "kid_explanation": "The special information you already have can make AI far more useful than generic answers.",
+          "analogy": "Your family's secret recipe makes cookies no shop can copy.",
+          "demo_idea": "Ask a question about your own school; compare a general answer with one using a class fact sheet."
+        },
+        {
+          "name": "Guardrails stop runaway agents",
+          "category": "safety-ethics",
+          "kid_explanation": "An agent once sent a discount code to 200,000 people by mistake, so you add checks before big actions.",
+          "analogy": "A safety gate at the top of the stairs stops a toddler before they fall.",
+          "demo_idea": "Build a domino run with a 'stop block' that a person must remove before the chain can reach the end."
+        },
+        {
+          "name": "Being able to explain AI decisions",
+          "category": "safety-ethics",
+          "kid_explanation": "If an AI does something important, you should be able to explain why it did it.",
+          "analogy": "A maths teacher wants to see your working, not just the answer.",
+          "demo_idea": "Solve a puzzle and write down each step; swap with a partner to check the reasoning."
+        },
+        {
+          "name": "When not to use AI",
+          "category": "safety-ethics",
+          "kid_explanation": "Some jobs are too risky or simple for AI, and a person should do them.",
+          "analogy": "You don't use a crane to lift a cup of tea.",
+          "demo_idea": "Sort task cards into 'good for AI', 'better for a person', 'needs both'."
+        }
+      ],
+      "key_takeaways": [
+        "AI can sound sure and still be wrong.",
+        "Your own data is a hidden advantage.",
+        "Guardrails and approval steps stop agents going rogue.",
+        "You should be able to explain what the AI did and why."
+      ]
+    },
+    {
+      "id": "UsfCe5fJK6A",
+      "title": "100 Hours Testing Deepseek Harness vs. Claude Code. What You Need to Know.",
+      "concepts": [
+        {
+          "name": "What a harness is",
+          "category": "ai-models",
+          "kid_explanation": "A harness is the program around an AI model that gives it tools and lets it work on tasks; the same model can live in different harnesses.",
+          "analogy": "The same engine can go in different cars; the car decides how you steer and what it can carry.",
+          "demo_idea": "Put the same toy figure in two different 'vehicles' (a box cart vs a Lego truck) and see which gets a job done better."
+        },
+        {
+          "name": "Same model, different results",
+          "category": "ai-models",
+          "kid_explanation": "Testing two harnesses with the same model shows how much the tool around the AI matters.",
+          "analogy": "Two chefs with identical ingredients can still make different meals.",
+          "demo_idea": "Give two kids identical Lego sets but different instruction styles; compare the builds."
+        },
+        {
+          "name": "Cost, speed and reliability",
+          "category": "ai-models",
+          "kid_explanation": "When picking an AI tool, check how much it costs, how fast it is and whether it breaks often.",
+          "analogy": "Choosing a bike: price, how fast it goes, and whether the chain keeps falling off.",
+          "demo_idea": "Race two paper boats; record speed, whether they sink, and 'cost' in paper used."
+        },
+        {
+          "name": "Customization",
+          "category": "tools-skills",
+          "kid_explanation": "Some tools let you change lots of settings so they work your way, but new tools can be buggy.",
+          "analogy": "A build-your-own bike lets you pick every part, but it might need more fixing.",
+          "demo_idea": "Customise a paper aeroplane design with one change at a time and test each."
+        }
+      ],
+      "key_takeaways": [
+        "The harness around a model changes speed and quality.",
+        "Compare tools on cost, speed, reliability and customization.",
+        "A new tool can be impressive but still feel like a preview.",
+        "Test with the same model to see the harness's real effect."
+      ]
+    },
+    {
+      "id": "QUI6Ug4cHnE",
+      "title": "I Built The Ultimate Claude Website Design Skill (steal this)",
+      "concepts": [
+        {
+          "name": "Reusable skills",
+          "category": "tools-skills",
+          "kid_explanation": "A skill packages a way of working so the AI can do a type of job well again and again, without copying one template.",
+          "analogy": "A recipe method you can use for many different cakes, not just one flavour.",
+          "demo_idea": "Write a 'how to design a poster' skill card, then use it to make posters on two different topics."
+        },
+        {
+          "name": "AI that interviews you first",
+          "category": "prompting",
+          "kid_explanation": "A good helper asks you questions about what you want before starting.",
+          "analogy": "A hairdresser asks how you want your hair before cutting.",
+          "demo_idea": "One kid plays 'designer' and must ask five questions before drawing a website for a partner."
+        },
+        {
+          "name": "Planning the user journey",
+          "category": "building-apps",
+          "kid_explanation": "Think about what a visitor sees step by step as they scroll down a web page.",
+          "analogy": "A museum tour path that leads you from room to room in a planned order.",
+          "demo_idea": "Draw a long paper scroll showing what someone sees at each part of a website, top to bottom."
+        },
+        {
+          "name": "Self-verification and feedback",
+          "category": "building-apps",
+          "kid_explanation": "The AI checks its own build, then a person gives focused feedback to make a better version.",
+          "analogy": "Checking your homework, then having a teacher mark it and fixing the red marks.",
+          "demo_idea": "Make a first draft drawing, get one piece of feedback, and redraw; compare versions."
+        },
+        {
+          "name": "AI-generated assets",
+          "category": "ai-basics",
+          "kid_explanation": "AI can create images and other pieces for a website if you don't already have them.",
+          "analogy": "A prop maker who can make any costume you ask for the school play.",
+          "demo_idea": "Describe a picture in words for a partner to draw, like a text-to-image model."
+        }
+      ],
+      "key_takeaways": [
+        "Skills let AI repeat a style of work without one fixed template.",
+        "Asking about the user journey first gives better sites.",
+        "Self-verification plus a focused feedback pass improves drafts.",
+        "AI can generate missing assets."
+      ]
+    },
+    {
+      "id": "_kK_4cOYF4o",
+      "title": "This Stealth Model Makes Claude Code Free. Here's How.",
+      "concepts": [
+        {
+          "name": "Swapping the model behind a tool",
+          "category": "ai-models",
+          "kid_explanation": "Some AI tools let you plug in a different AI brain, including free ones, through a routing service.",
+          "analogy": "Swapping the batteries in a torch for a different brand.",
+          "demo_idea": "Use one remote-controlled car with two different battery packs and compare how it runs."
+        },
+        {
+          "name": "Free vs paid models",
+          "category": "ai-models",
+          "kid_explanation": "Free models can handle some jobs well, but paid models are often better for harder tasks.",
+          "analogy": "A free bike from a neighbour works for the park, but a racing bike is better for a race.",
+          "demo_idea": "Sort task cards into 'easy job' and 'hard job' and decide which needs the stronger 'paid' helper."
+        },
+        {
+          "name": "Privacy trade-offs",
+          "category": "safety-ethics",
+          "kid_explanation": "If you send your work to an unknown model, you may not know who sees it or what they do with it.",
+          "analogy": "Giving your diary to a stranger to read aloud versus a trusted friend.",
+          "demo_idea": "Sort pretend messages into 'OK to share with a stranger' and 'keep private'."
+        },
+        {
+          "name": "Testing on real tasks",
+          "category": "ai-models",
+          "kid_explanation": "Try a model on actual jobs like building a web page or analysing data to see where it works.",
+          "analogy": "Test-driving a car on the roads you really use.",
+          "demo_idea": "Give a 'model' player tasks of rising difficulty and mark where they start struggling."
+        }
+      ],
+      "key_takeaways": [
+        "A coding tool can be pointed at free models through a router.",
+        "Free models handle some tasks but fall short on harder ones.",
+        "Anonymous models raise privacy, speed and reliability questions.",
+        "Test on your real work before switching."
+      ]
+    },
+    {
+      "id": "yCACmFTiCto",
+      "title": "Turn Claude Into a One Person Marketing Team in 38 Mins",
+      "concepts": [
+        {
+          "name": "Brand-aware project context",
+          "category": "memory-knowledge",
+          "kid_explanation": "Give the AI your brand colours, logo and style so everything it makes looks like it belongs to you.",
+          "analogy": "A school uniform makes everyone look like they're from the same school.",
+          "demo_idea": "Create a brand card (colours, logo, 3 words), then make two posters that follow it."
+        },
+        {
+          "name": "Connecting tools with MCP",
+          "category": "tools-skills",
+          "kid_explanation": "MCP is a way to plug extra tools into an AI so it can use them, like an image or video maker.",
+          "analogy": "Plugging a games controller into a console so it can do more.",
+          "demo_idea": "Give a 'bot' player extra tool cards (camera, paint, video) only after they are 'plugged in' with a string."
+        },
+        {
+          "name": "AI-generated marketing content",
+          "category": "ai-basics",
+          "kid_explanation": "AI can help make websites, ads, carousels and short videos for a small business.",
+          "analogy": "A craft kit that helps you make posters, flyers and badges for a bake sale.",
+          "demo_idea": "Plan a bake-sale ad set: one poster, one 3-slide story, one slogan, using a shared brand card."
+        },
+        {
+          "name": "Human quality check",
+          "category": "safety-ethics",
+          "kid_explanation": "First AI drafts often need a person to check and polish them before sharing.",
+          "analogy": "A spell-check helps, but you still reread your letter before posting it.",
+          "demo_idea": "Review an AI-style draft poster with a checklist (spelling, colours, message) and fix issues."
+        },
+        {
+          "name": "Tracking results",
+          "category": "business-money",
+          "kid_explanation": "A tracker shows which ads or posts are working so you know what to make more of.",
+          "analogy": "A scoreboard showing which team is winning.",
+          "demo_idea": "Make a tally chart of which of three posters classmates like most."
+        }
+      ],
+      "key_takeaways": [
+        "A brand-aware project keeps AI output consistent.",
+        "MCP connects extra creative tools to the AI.",
+        "AI can produce a website and many ad formats quickly.",
+        "First drafts need a human touch and a tracker to measure results."
+      ]
+    },
+    {
+      "id": "tgjYMym_0-c",
+      "title": "Sell These 5 Most In Demand AI Automations in 2026",
+      "concepts": [
+        {
+          "name": "Researching real demand",
+          "category": "business-money",
+          "kid_explanation": "Before building, look at surveys, job ads and communities to see what people actually want to buy.",
+          "analogy": "Checking which ice-cream flavours people ask for before opening a shop.",
+          "demo_idea": "Survey classmates on three helper-bot ideas and chart which is most wanted."
+        },
+        {
+          "name": "Customer support and voice reception bots",
+          "category": "automation",
+          "kid_explanation": "AI can answer common customer questions and pick up phone calls for a business.",
+          "analogy": "A friendly receptionist who answers the phone and knows the usual answers.",
+          "demo_idea": "Role-play a receptionist bot with a card of common questions and answers; anything else goes to a human."
+        },
+        {
+          "name": "Document processing",
+          "category": "automation",
+          "kid_explanation": "AI can read forms and papers and pull out important details automatically.",
+          "analogy": "A sorting machine at the post office that reads addresses and puts letters in the right bin.",
+          "demo_idea": "Give kids mixed paper 'forms' and have them extract name and date into a table as fast as they can."
+        },
+        {
+          "name": "Guardrails and metrics",
+          "category": "safety-ethics",
+          "kid_explanation": "Automations need safety limits and numbers to show they're working properly.",
+          "analogy": "Bumpers on a bowling lane plus a scoreboard.",
+          "demo_idea": "Set rules for a bot game (what it must never say) and count how many correct answers it gives."
+        },
+        {
+          "name": "A focused specialist portfolio",
+          "category": "business-money",
+          "kid_explanation": "One real project for a specific industry builds more trust than lots of generic demos.",
+          "analogy": "A baker known for amazing bread gets more customers than one who makes everything badly.",
+          "demo_idea": "Pick one pretend customer (a dentist) and design one helper bot just for them."
+        }
+      ],
+      "key_takeaways": [
+        "Pick automations businesses are really paying for.",
+        "Support, voice reception, document processing, onboarding and process discovery are in demand.",
+        "Build in guardrails and track metrics.",
+        "One relevant industry project beats many generic demos."
+      ]
+    },
+    {
+      "id": "TMPUUyQC5aM",
+      "title": "A Week of Grok Bot Lessons in 10 Mins",
+      "concepts": [
+        {
+          "name": "A chief-of-staff bot",
+          "category": "agents",
+          "kid_explanation": "One main bot organises the other bots and decides who does what.",
+          "analogy": "A team captain who tells each player their position.",
+          "demo_idea": "Choose a 'captain' who hands task cards to 'bot' players to finish a group puzzle."
+        },
+        {
+          "name": "Shared memory across bots",
+          "category": "memory-knowledge",
+          "kid_explanation": "All the bots share one memory so they don't forget or repeat work.",
+          "analogy": "A family fridge calendar everyone checks.",
+          "demo_idea": "Keep a shared board; each bot must write what it did and read it before starting."
+        },
+        {
+          "name": "Teaching by showing",
+          "category": "prompting",
+          "kid_explanation": "You can teach a bot a task by recording yourself doing it on screen.",
+          "analogy": "Learning a dance by watching someone do it first.",
+          "demo_idea": "One kid does a task silently while another watches, then repeats it exactly."
+        },
+        {
+          "name": "Logging work",
+          "category": "agents",
+          "kid_explanation": "Bots write down what they did in a task tool so people can check and trust them.",
+          "analogy": "A ship's logbook recording every day's journey.",
+          "demo_idea": "Keep a log sheet while doing a short chore and review it afterwards."
+        },
+        {
+          "name": "Routines and saved logins",
+          "category": "automation",
+          "kid_explanation": "Bots can run jobs on a schedule and remember browser settings so they can pick up tasks smoothly.",
+          "analogy": "A school bag packed the night before so you're ready each morning.",
+          "demo_idea": "Set up a 'ready kit' and a timer; each time it rings the bot does the same job using the kit."
+        }
+      ],
+      "key_takeaways": [
+        "A chief-of-staff bot coordinates the team.",
+        "Shared memory and connections turn separate bots into one system.",
+        "Screen recordings help teach tasks.",
+        "Logging and routines make bots easier to manage and trust."
+      ]
+    },
+    {
+      "id": "zpS6JGJNaGg",
+      "title": "How to Sell Claude Workflows (Without Starting an Agency)",
+      "concepts": [
+        {
+          "name": "Why many AI projects fail",
+          "category": "business-money",
+          "kid_explanation": "Lots of companies try AI but don't get results, often because nobody fixes the right problem.",
+          "analogy": "Buying a fancy tool kit but never building anything with it.",
+          "demo_idea": "List reasons a school project could fail even with great supplies, then match fixes."
+        },
+        {
+          "name": "Being the 'AI person'",
+          "category": "business-money",
+          "kid_explanation": "People who know how to use AI well at work are in demand and can earn more.",
+          "analogy": "The one kid in class who knows how to fix the printer gets asked by everyone.",
+          "demo_idea": "Each kid teaches a partner one simple AI-safety or prompting tip in two minutes."
+        },
+        {
+          "name": "Pick the number that matters",
+          "category": "business-money",
+          "kid_explanation": "Choose one measurement a business cares about and show your workflow improves it.",
+          "analogy": "A runner focuses on lap time to know if training works.",
+          "demo_idea": "Measure how long a class task takes, try a shortcut, and measure again."
+        },
+        {
+          "name": "Find the real bottleneck",
+          "category": "business-money",
+          "kid_explanation": "The biggest win comes from fixing the slowest step, not just adding AI everywhere.",
+          "analogy": "A queue at lunch is slow because of the one till, not the dinner ladies.",
+          "demo_idea": "Time each step of making a sandwich as a team and find the slowest one."
+        }
+      ],
+      "key_takeaways": [
+        "You can sell AI workflows without building an agency.",
+        "Most AI pilots fail to return value, so focus matters.",
+        "Tie work to a specific number.",
+        "Fix the real bottleneck first."
+      ]
+    },
+    {
+      "id": "WCrnS09vpfo",
+      "title": "I Made Codex and Claude Code Build the Same App. One Clearly Won.",
+      "concepts": [
+        {
+          "name": "Same prompt, different builds",
+          "category": "ai-models",
+          "kid_explanation": "Two AI coding tools given identical instructions can still build quite different apps.",
+          "analogy": "Two kids given the same Lego instructions might still build different spaceships if the steps are loose.",
+          "demo_idea": "Give two teams the same one-line brief for a paper app and compare the results."
+        },
+        {
+          "name": "Usability vs deep architecture",
+          "category": "building-apps",
+          "kid_explanation": "One tool made an easier-to-use app fast; the other built stronger foundations and reliability.",
+          "analogy": "One builder makes a pretty shed quickly; another spends longer on strong foundations.",
+          "demo_idea": "Build two paper towers: one decorated quickly, one built to hold a book. Test both."
+        },
+        {
+          "name": "Agents, tools and tests",
+          "category": "agents",
+          "kid_explanation": "Coding tools can use several helper agents and run tests to check the app works.",
+          "analogy": "A pit crew where each person checks a different part of the car.",
+          "demo_idea": "Assign 'tester' kids to check different parts of a paper form app for mistakes."
+        },
+        {
+          "name": "Cost, tokens and speed",
+          "category": "ai-basics",
+          "kid_explanation": "Each tool used different amounts of time, tokens and money to build the app.",
+          "analogy": "Two road trips to the same place can use different amounts of fuel and time.",
+          "demo_idea": "Keep score cards for time taken and pieces used when two teams build the same thing."
+        },
+        {
+          "name": "Choosing the right tool for the job",
+          "category": "ai-models",
+          "kid_explanation": "Different AI tools are good at different things, so pick based on your task.",
+          "analogy": "A hammer for nails, a screwdriver for screws.",
+          "demo_idea": "Match tool cards to jobs and explain why each fits."
+        }
+      ],
+      "key_takeaways": [
+        "The same prompt can produce very different apps.",
+        "One tool favoured quick usability, the other deeper architecture and reliability.",
+        "Compare cost, tokens, speed and testing.",
+        "How you prompt affects which tool fits best."
+      ]
+    }
+  ]
+}

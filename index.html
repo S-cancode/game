@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Academy World</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <canvas id="c"></canvas>
+
+  <div id="hud" hidden>
+    <div id="crosshair"></div>
+    <div id="prompt" hidden></div>
+    <div id="stars"><span class="star-icon">★</span> <span id="star-count">0</span> / <span id="star-total">0</span></div>
+    <div id="room-toast" hidden></div>
+    <div id="toast" hidden></div>
+    <div id="keys">WASD move · Mouse look · Space jump · E use / grab · Click throw · M map · H help</div>
+  </div>
+
+  <div id="start" class="overlay">
+    <div class="panel start-panel">
+      <div class="kicker">Welcome, explorer!</div>
+      <h1>AI Academy World</h1>
+      <p class="lede">A 3D lesson campus built from Nate Herk's last 100 YouTube videos. Walk into 12 rooms, play with real-physics experiments, and learn how AI really works.</p>
+      <div class="controls-grid">
+        <div><kbd>W A S D</kbd> walk</div>
+        <div><kbd>Mouse</kbd> look around</div>
+        <div><kbd>Space</kbd> jump</div>
+        <div><kbd>Shift</kbd> run</div>
+        <div><kbd>E</kbd> read · press · grab</div>
+        <div><kbd>Click</kbd> throw what you hold</div>
+        <div><kbd>M</kbd> map &amp; teleport</div>
+        <div><kbd>Esc</kbd> pause</div>
+      </div>
+      <p class="goal">Collect <b>3 stars in every room</b>: read the boards, finish the experiment, and pass the quiz.</p>
+      <button id="play-btn" class="big-btn">Enter the Academy</button>
+      <label class="check"><input type="checkbox" id="voice-toggle" checked /> Read lessons out loud</label>
+    </div>
+  </div>
+
+  <div id="card" class="overlay" hidden>
+    <div class="panel card-panel">
+      <div class="kicker" id="card-kicker"></div>
+      <h2 id="card-title"></h2>
+      <div id="card-body"></div>
+      <div class="card-actions">
+        <button id="card-speak" class="ghost-btn">🔊 Read to me</button>
+        <button id="card-close" class="big-btn">Got it! (E)</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="quiz" class="overlay" hidden>
+    <div class="panel card-panel">
+      <div class="kicker" id="quiz-kicker">Quiz</div>
+      <h2 id="quiz-q"></h2>
+      <div id="quiz-options"></div>
+      <div id="quiz-feedback"></div>
+      <div class="card-actions">
+        <button id="quiz-close" class="ghost-btn">Leave quiz</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="map" class="overlay" hidden>
+    <div class="panel map-panel">
+      <div class="kicker">Campus map · click a room to teleport</div>
+      <h2>Where to next?</h2>
+      <div id="map-grid"></div>
+      <div class="card-actions">
+        <button id="map-close" class="big-btn">Close (M)</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="pause" class="overlay" hidden>
+    <div class="panel start-panel">
+      <h1>Paused</h1>
+      <p class="lede" id="pause-progress"></p>
+      <button id="resume-btn" class="big-btn">Keep exploring</button>
+      <button id="reset-btn" class="ghost-btn">Reset my stars</button>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+#!/usr/bin/env python3
+"""Build src/videos.js: every video (from data/videos.tsv) mapped to a game room.
+
+Room assignment uses the concepts extracted from transcripts (data/analysis/*.json)
+when available, falling back to title keywords. Re-run after new analysis arrives:
+    python3 scripts/build_videos.py
+"""
+import glob
+import json
+import os
+import re
+from collections import Counter
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+CATEGORY_ROOM = {
+    'ai-basics': 'brain', 'prompting': 'prompt', 'agents': 'agent', 'tools-skills': 'skills',
+    'automation': 'factory', 'memory-knowledge': 'library', 'building-apps': 'studio',
+    'business-money': 'market', 'safety-ethics': 'safety', 'ai-models': 'models',
+}
+# concept-name overrides (checked before the category)
+NAME_ROOM = [
+    (r'context|token|cach|handoff|forget|stateless|context rot', 'context'),
+    (r'sub-?agent|orchestrat|parallel|delegat|\bteam|boss|worker|fan.?out|fanning', 'team'),
+]
+# title keyword fallback, most specific first
+TITLE_ROOM = [
+    (r'token', 'context'),
+    (r'subagent|sub-agent|orchestrat|team', 'team'),
+    (r'second brain|wiki|memory|operating system|ai os', 'library'),
+    (r'skill|mcp|tool|plugin|api|browser agent', 'skills'),
+    (r'automat|workflow|deploy|trigger|inbox|schedule|n8n', 'factory'),
+    (r'prompt', 'prompt'),
+    (r'agent loop|agent', 'agent'),
+    (r'safety|evil|stop ai|kills all humans|dangerous|agi', 'safety'),
+    (r'\bvs\.?\b|tested|compare|benchmark|dropped|just dropped|is here|mythos|coming|glm|deepseek|jev|fugu|opus|fable|gpt|sol\b|astra', 'models'),
+    (r'sell|business|agency|money|pric|offer|client|career|job|millionaire|retainer|lead gen|marketing|\$', 'market'),
+    (r'build|app|website|design|saas|course|code|codex|claude code|video', 'studio'),
+    (r'history|explained|100 years|levels', 'brain'),
+]
+
+
+def load_analysis():
+    by_id = {}
+    for path in sorted(glob.glob(os.path.join(ROOT, 'data', 'analysis', '*.json'))):
+        data = json.load(open(path))
+        videos = data['videos'] if isinstance(data, dict) else data
+        for v in videos:
+            vid = v.get('id')
+            concepts = v.get('concepts') or v.get('c') or []
+            norm = []
+            for c in concepts:
+                if isinstance(c, dict):
+                    norm.append({'name': c['name'], 'category': c['category'], 'kid': c.get('kid_explanation', '')})
+                else:  # compact remote format: [name, category, explanation]
+                    norm.append({'name': c[0], 'category': c[1], 'kid': c[2] if len(c) > 2 else ''})
+            by_id[vid] = norm
+    return by_id
+
+
+def concept_room(c):
+    for pat, room in NAME_ROOM:
+        if re.search(pat, c['name'], re.I):
+            return room
+    return CATEGORY_ROOM.get(c['category'], 'brain')
+
+
+def title_room(title):
+    for pat, room in TITLE_ROOM:
+        if re.search(pat, title, re.I):
+            return room
+    return 'brain'
+
+
+def main():
+    analysis = load_analysis()
+    out = []
+    for line in open(os.path.join(ROOT, 'data', 'videos.tsv')):
+        vid, title, dur = line.rstrip('\n').split('\t')
+        concepts = analysis.get(vid, [])
+        if concepts:
+            counts = Counter(concept_room(c) for c in concepts)
+            room = counts.most_common(1)[0][0]
+            rooms = [r for r, _ in counts.most_common()]
+        else:
+            room = title_room(title)
+            rooms = [room]
+        out.append({
+            'id': vid, 'title': title, 'minutes': round(int(dur) / 60) if dur.isdigit() else None,
+            'room': room, 'rooms': rooms[:4], 'analysed': bool(concepts),
+            'source': ('transcript' if os.path.exists(os.path.join(ROOT, 'data', 'transcripts', vid + '.txt'))
+                       else 'metadata' if concepts else 'title'),
+            'concepts': [c['name'] for c in concepts][:8],
+        })
+    # per-room "more from the videos" tips: distinct concepts whose room matches, spread across videos
+    tips = {}
+    title_of = {v['id']: v['title'] for v in out}
+    for vid, concepts in analysis.items():
+        for c in concepts:
+            room = concept_room(c)
+            if not c.get('kid'):
+                continue
+            tips.setdefault(room, []).append({'name': c['name'], 'text': c['kid'], 'video': title_of.get(vid, '')})
+    room_tips = {}
+    for room, items in tips.items():
+        seen, picked, used_videos = set(), [], Counter()
+        # prefer variety: at most 2 tips per video, skip near-duplicate names
+        for it in sorted(items, key=lambda x: len(x['text'])):
+            key = re.sub(r'[^a-z]', '', it['name'].lower())[:14]
+            if key in seen or used_videos[it['video']] >= 2:
+                continue
+            seen.add(key); used_videos[it['video']] += 1
+            picked.append(it)
+            if len(picked) >= 8:
+                break
+        room_tips[room] = picked
+    js = ('// Generated by scripts/build_videos.py: the last 100 Nate Herk videos mapped to rooms.\n'
+          'export const VIDEOS = ' + json.dumps(out, ensure_ascii=False, indent=1) + ';\n'
+          'export const ROOM_TIPS = ' + json.dumps(room_tips, ensure_ascii=False, indent=1) + ';\n')
+    open(os.path.join(ROOT, 'src', 'videos.js'), 'w').write(js)
+    per_room = Counter(v['room'] for v in out)
+    src = Counter(v['source'] for v in out)
+    print(f"{len(out)} videos analysed from: {dict(src)}")
+    print(dict(per_room))
+
+
+if __name__ == '__main__':
+    main()
